@@ -92,6 +92,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Foursquare chekins widget] (https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Freeday Countdown](https://gist.github.com/Brunas/3f4a08fe875f9bcb883f) | Countdown till next freeday, e.g. weekend or bank holiday | [Brunas](https://github.com/Brunas) |
+| [FreeSwitch](https://gist.github.com/mestizo/2b283adcd7542ca90d95a06b928de483) | Display Freeswitch Statistics | [Mestizo](https://github.com/mestizo) |
 | [Freshdesk Dash](https://gist.github.com/kazekent/8684313)| Display a short list of Freshdesk users with the most tickets assigned. | [Kent Dahl](https://github.com/kazekent) |
 | [FridayBeer](https://gist.github.com/mr-deamon/10736460) | Show your need for a friday-afternoon beer | [mr-deamon](https://github.com/mr-deamon)
 | [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
