@@ -42,3 +42,6 @@ Here's [a list of awesome widgets](https://github.com/dashing-io/dashing/wiki/Ad
 
 ## Great Resources
 * [Dashing Workshop Video](https://vimeo.com/95307499)
+
+## Common Issues
+* Can't open more than # tabs: https://github.com/Dashing-io/dashing/issues/3
