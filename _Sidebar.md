@@ -14,7 +14,7 @@
   - [[How to: Send HTML data to your widgets]]
   - [[How to: Send mysql data to your widgets]]
   - [[How to: Setup a Graph]]
-  - [[How to: Store data to display from database]]
+  - [[How to: Store data to and display from database]]
   - [[How to: Update a Dashboard using a spreadsheet]]
   - [[How to: update dashboard in Django]]
   - [[How to: Update font awesome fonts from version 3 to 4]]
