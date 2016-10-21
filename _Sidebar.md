@@ -3,3 +3,13 @@
 * [[Dashing Workshop]]
 * How Tos
   - [[How to: Add authentication]]
+  - [[How to: Change the default dashboard]]
+  - [[How to: Debug incoming widget data]]
+  - [[How to: Define a data model and store history data to database]]
+  - [[How to: Deploy to Heroku]]
+  - [[How to: Prevent a job from overlapping with itself]]
+  - [[How to: Run dashing on a sub path]]
+  - [[How to: Run Dashing on Puma]]
+  - [[How to: Run on a different port, or in production]]
+  - [[How to: Send HTML data to your widgets]]
+  - [[How to: Send mysql data to your widgets]]
