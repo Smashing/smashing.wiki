@@ -133,6 +133,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [hadoop_job_tracker_stats]( https://gist.github.com/663025b174cc5d8bf486) | Hadoop job tracker stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [Elastic_search]( https://gist.github.com/1a323e86edc1e61b16ddb05cbcd5a50a) | Elastic search Dashbord| [Juned Memon](https://github.com/junaid18183) |
+| [Elasticsearch marvel] (https://github.com/sterchelen/elasticsearch_dashing_module) | Health Elasticsearch monitorer | [Sterchele Nicolas] (https://github.com/sterchelen) |
 | [HAMWeather.com weather](https://gist.github.com/Brunas/ad6b7493902145b54a8c) | Extended weather widget using HAMWeather.com | [Brunas](https://github.com/Brunas) |
 | [Haproxy](https://github.com/rstruber/dashing-haproxy) | Dashboard for haproxy overall status and down hosts. | [Ryan Struber](https://github.com/rstruber) |
 | [Hatena Bookmark Favorites List](https://gist.github.com/a-know/0246e1156b391973cf8f) | Displays [Hatena Bookmark](http://b.hatena.ne.jp/) Favorites List of user you specified. | [a-know](https://github.com/a-know) |
