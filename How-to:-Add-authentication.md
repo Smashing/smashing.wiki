@@ -9,9 +9,32 @@ helpers do
 end
 ```
 
+# <a id="token"></a>Authenticating via `auth_token` Querystring Param
+Add the following to your `config.ru` file:
+
+```ruby
+configure do
+  set :auth_token, 'YOUR_AUTH_TOKEN'
+  enable :sessions
+
+  helpers do
+    def protected!
+      if session.include?('auth_token') && authenticated?(session['auth_token'])
+        return
+      end
+      unless authenticated?(params['token'])
+        response['WWW-Authenticate'] = %(Basic realm="Restricted Area")
+        throw(:halt, [401, "Not authorized\n"])
+      end
+      session['auth_token'] = params['token']
+    end
+  end
+end
+```
+
 # <a id="httpbasic"></a>Authenticating with HTTP Basic Auth
 
-Add the following to your `config.ru` file
+Add the following to your `config.ru` file:
 
 ```ruby
 helpers do
