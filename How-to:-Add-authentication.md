@@ -39,7 +39,7 @@ Add the following to your `config.ru` file
 helpers do
 
     def protected!
-      # Define blocked ips
+      # Define whitelisted ips
       @ips = ['127.0.0.1', 'your-ips-here']
 
       # If request ip not included
