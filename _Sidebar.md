@@ -1,8 +1,9 @@
 * [[Home]]
 * [[Additional Widgets]]
 * [[Dashing Workshop]]
-* How Tos
+* Security
   - [[How to: Add authentication]]
+* How Tos
   - [[How to: Change the default dashboard]]
   - [[How to: Debug incoming widget data]]
   - [[How to: Define a data model and store history data to database]]
