@@ -62,7 +62,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Codecov](https://github.com/ParkWhiz/codecov_list) | Codecov list of status and trends in test coverage | [Mike Bueti](https://github.com/mbueti) |
-| [Codeship](https://github.com/Edools/dashing-codeship) | Codeship widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
+| [Codeship](https://github.com/adamtrousdale/dashing-codeship) | Codeship widget | [Adam Trousdale](https://github.com/adamtrousdale) |
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom) |
 | [Constant Contact](https://gist.github.com/jonasrosland/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [jonasrosland](https://github.com/jonasrosland) |
