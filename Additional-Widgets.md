@@ -140,7 +140,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Havag Info](https://gist.github.com/stefan-walluhn/8c617513b6188547a864) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
 | [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else] (https://github.com/aelse) |
 | [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
-| [Heroku Dynos](https://gist.github.com/robotmay/5999634) | Displays number of active Heroku dynos | [robotmay](https://github.com/robotmay) |
+| [Heroku Dynos](https://gist.github.com/adamtrousdale/e8c7cc339563af3e8d62dae3ec0b1657) | Displays number of active Heroku dynos | [Adam Trousdale](https://github.com/adamtrousdale) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
 | [Hipchat User Presence](https://gist.github.com/machadolab/4f67d88ec6e31dbc11ec) | Show hipchat user presence state | [machadolab](https://gist.github.com/machadolab) |
 | [HockeyApp](https://gist.github.com/x2on/eb33c56213db3771cd01) | Dashing Widget for displaying HockeyApp App Crashes. | [x2on](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
