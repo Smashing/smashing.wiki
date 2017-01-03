@@ -10,7 +10,7 @@ _1. I have added additional gems to this guide as they add functionality to the 
 
 _2. Replace all UPPER CASE text with your details._
 
-_3. My VM specs: 2GB RAM, 2vCPU, 25GB HDD._
+_3. My VM specs: 2GB RAM, 2vCPU, 25GB HDD & 1 NIC adapter._
 
 ***
 
