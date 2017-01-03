@@ -1,5 +1,3 @@
-# How to: Install Smashing on Ubuntu 16.04.1
-
 This guide will take you through the steps required in order to get smashing running on a **fresh new-build of [Ubuntu 16.04.1 LTS](https://www.ubuntu.com/download/server)**.
 
 ***
