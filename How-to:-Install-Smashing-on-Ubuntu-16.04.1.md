@@ -10,6 +10,8 @@ _1. I have added additional gems to this guide as they add functionality to the 
 
 _2. Replace all UPPER CASE text with your details._
 
+_3. My VM specs: 2GB RAM, 2vCPU, 25GB HDD._
+
 ***
 
 ### Let's go ahead and get some pre-reqs done and get Ruby installed...
@@ -75,6 +77,6 @@ Go ahead and edit the `Gemfile` in your new project's folder and once you are do
 
 ***
 
-Hope this guide helps some of you out!!
+Hope this guide helps some of you out & if you have any questions/comments, then please create a ticket in the issues section.
 
 Martyn T. Keigher.
