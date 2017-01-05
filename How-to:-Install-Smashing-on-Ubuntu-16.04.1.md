@@ -37,7 +37,7 @@ _At the time of writing, the version is "ruby 2.2.6p396 (2016-11-15 revision 568
 
 ### ... next up, let's go grab some gems ...
 
-`sudo gem install bundler roo mysql2 bundle htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json google-api-client puma passenger`
+`sudo gem install bundler roo mysql2 bundle htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger`
 
 `sudo gem install smashing`
 
