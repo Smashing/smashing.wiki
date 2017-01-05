@@ -46,7 +46,7 @@ _Be patient with both the sinatra & sinatra-contrib gems, as they do take some t
 
 ### ... finally, lets get Smashing! :) 
 
-`cd ~`
+`sudo mkdir ~/smashing && cd ~/smashing`
 
 `smashing new MY_PROJECT`
 
