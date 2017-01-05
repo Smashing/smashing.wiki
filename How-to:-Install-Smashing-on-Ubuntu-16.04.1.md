@@ -46,6 +46,8 @@ _Be patient with both the sinatra & sinatra-contrib gems, as they do take some t
 
 ### ... finally, lets get Smashing! :) 
 
+`cd ~`
+
 `smashing new MY_PROJECT`
 
 `cd MY_PROJECT`
