@@ -283,6 +283,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
+| [Transilien Next Trains](https://framagit.org/tg/transilien_next_trains) | Next train departures and status for a favorite train station of Transilien (Paris main suburban railway network) | [Thomas G](https://framagit.org/tg) |
 | [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
