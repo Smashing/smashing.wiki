@@ -26,12 +26,12 @@ Here's [a list of awesome widgets](https://github.com/Smashing/smashing/wiki/Add
 ## How To's
 * [[How To: Add authentication]] 
 * [[How To: Deploy to Heroku]]
-* [[How To: Run Smashing on Puma]]
+* [[How To: Run Dashing on Puma](https://github.com/Shopify/dashing/wiki/How-To%3A-Run-Dashing-on-Puma)]
 * [[How To: Send HTML data to your widgets]]
 * [[How To: Run on a different port, or in production]]
 * [[How To: Debug incoming widget data]]
 * [[How To: Change the default dashboard]]
-* [[How To: Run smashing on a sub path]]
+* [[How To: Run smashing on a sub path](https://github.com/Shopify/dashing/wiki/How-To%3A-Run-dashing-on-a-sub-path)]
 * [[How To: Update font awesome fonts from version 3 to 4]] 
 * [[How To: Prevent a job from overlapping with itself]]
 * [How To: Share your widgets](https://github.com/Smashing/smashing/wiki/Additional-Widgets)
