@@ -1,18 +1,18 @@
-Dashing runs on [Thin](http://code.macournoyer.com/thin/) behind the scenes. That means that any config for running thin works.
+Smashing runs on [Thin](http://code.macournoyer.com/thin/) behind the scenes. That means that any config for running thin works.
 Example:
 
 ```
-  dashing start -p 5000 -e production
+  smashing start -p 5000 -e production
 ```
 
 ## Run in the background
 
 ```
-  dashing start -d
+  smashing start -d
 ```
-Stop dashing running in the background:
+Stop smashing running in the background:
 ```
-  dashing stop
+  smashing stop
 ```
 
 ## Service scripts
