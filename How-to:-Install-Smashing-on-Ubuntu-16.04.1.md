@@ -16,7 +16,7 @@ _3. My VM specs: 2GB RAM, 2vCPU, 25GB HDD & 1 NIC adapter._
 
 `sudo apt-get update && sudo apt-get -y upgrade`
 
-`sudo apt-get -y install curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev nodejs unzip make libmysqlclient-dev`
+`sudo apt-get -y install curl zlib1g-dev build-essential libssl-dev libgmp-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev nodejs unzip make libmysqlclient-dev`
 
 `cd ~ && wget http://ftp.ruby-lang.org/pub/ruby/2.2/ruby-2.2.6.tar.gz`
 
