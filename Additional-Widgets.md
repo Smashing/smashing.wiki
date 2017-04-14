@@ -187,6 +187,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else] (https://github.com/aelse) |
 | [Nagios-Check_MK](https://github.com/derrybarry/nagios-check_MK) | Check_MK cpu/disk data | [Barry Tracey](https://github.com/derrybarry) |
 | [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel] (https://github.com/jsinghsamuel/) |
+| [National Rail Live Data](https://github.com/Smittey/Dashional-Rail) | Dashional Rail - Live train schedule updates from National Rail for a specified station | [Smittey](https://github.com/Smittey) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
 | [netatmo](https://github.com/olf/dashing_netatmo) | measurements from your netatmo personal weather station | [Olf](https://github.com/olf) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
