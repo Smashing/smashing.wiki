@@ -6,25 +6,32 @@ _Note: Replace all UPPER CASE text with your details._
 
 #### Ruby & NodeJS
 
-`sudo apt-get update && sudo apt-get install ruby ruby-dev build-essential nodejs`
+```sh
+sudo apt-get update
+sudo apt-get install ruby ruby-dev build-essential nodejs
+```
 
 NodeJS is one of the possible Javascript engines required by [execjs](https://github.com/sstephenson/execjs). You may try using one of the other choices too (untested).
 
 #### Gems
 
-`sudo gem install smashing bundler`
+```sh
+sudo gem install smashing bundler
+```
 
 Optional gems adding functionality to Smashing widgets
 
-`sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger`
+```sh
+sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger
+```
 
 ### Create Smashing project
 
-`mkdir ~/smashing-dashboards && cd ~/smashing-dashboards`
-
-`smashing new MY_PROJECT`
-
-`cd MY_PROJECT`
+```sh
+mkdir ~/smashing-dashboards && cd ~/smashing-dashboards
+smashing new MY_PROJECT
+cd MY_PROJECT
+```
 
 Go ahead and edit the `Gemfile` in your new project's folder and once you are done, run a `bundle install` command.
 
