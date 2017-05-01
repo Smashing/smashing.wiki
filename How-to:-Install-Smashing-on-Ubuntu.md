@@ -1,4 +1,4 @@
-This guide will take you through the steps required in order to get smashing running on a fresh installation of [Ubuntu 16.04 LTS](https://www.ubuntu.com/download/server). Replace all UPPER_CASE text with your details.
+This guide will take you through the steps required in order to get smashing running on a fresh installation of Ubuntu. This was tested using Ubuntu Server 14.04 LTS and Ubuntu 16.04 LTS but should also work for other recent Ubuntu versions including desktop versions. Replace all UPPER_CASE text with your details.
 
 ### Installing Smashing 
 
