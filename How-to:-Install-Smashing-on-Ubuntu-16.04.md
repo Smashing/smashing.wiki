@@ -12,47 +12,35 @@ _3. My VM specs: 2GB RAM, 2vCPU, 25GB HDD & 1 NIC adapter._
 
 ***
 
-### Let's go ahead and get some pre-reqs done and get Ruby installed...
+### Installing Smashing 
 
-`sudo apt-get update && sudo apt-get -y upgrade`
+#### Ruby & NodeJS
 
-`sudo apt-get -y install curl zlib1g-dev build-essential libssl-dev libgmp-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev nodejs unzip make libmysqlclient-dev`
+`sudo apt-get update && sudo apt-get install ruby ruby-dev build-essential nodejs`
 
-`cd ~ && wget http://ftp.ruby-lang.org/pub/ruby/2.2/ruby-2.2.6.tar.gz`
+NodeJS is one of the possible Javascript engines required by [execjs](https://github.com/sstephenson/execjs). You may try using one of the other choices too (untested).
 
-`tar -xzvf ruby-2.2.6.tar.gz`
+#### Gems
 
-`cd ruby-2.2.6/`
+`sudo gem install smashing bundler`
 
-`./configure`
+Optional gems adding functionality to Smashing widgets
 
-`make`
+`sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger`
 
-`sudo make install`
+### Create Smashing project
 
-`ruby -v`
-
-_At the time of writing, the version is "ruby 2.2.6p396 (2016-11-15 revision 56800)._
-
-
-### ... next up, let's go grab some gems ...
-
-`sudo gem install bundler roo mysql2 bundle htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger`
-
-`sudo gem install smashing`
-
-_Be patient with both the sinatra & sinatra-contrib gems, as they do take some time to complete!_
-
-
-### ... finally, lets get Smashing! :) 
-
-`sudo mkdir ~/smashing && cd ~/smashing`
+`mkdir ~/smashing-dashboards && cd ~/smashing-dashboards`
 
 `smashing new MY_PROJECT`
 
 `cd MY_PROJECT`
 
-Go ahead and edit the `Gemfile` in your new project's folder and once you are done, run a `bundle install` command, followed by `smashing start`. You should be now be able to view your dashboard at `http://YOUR.SERVER.DNS.NAME:3030`
+Go ahead and edit the `Gemfile` in your new project's folder and once you are done, run a `bundle install` command.
+
+### Start dashboard
+
+Run `smashing start` and you should be now be able to view your dashboard at `http://YOUR.SERVER.DNS.NAME:3030`
 
 
 ***
