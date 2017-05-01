@@ -31,7 +31,11 @@ smashing new MY_PROJECT
 cd MY_PROJECT
 ```
 
-Go ahead and edit the `Gemfile` in your new project's folder and once you are done, run a `bundle install` command.
+Go ahead and edit the `Gemfile` in your new project's folder and run
+
+```sh
+bundle install
+```
 
 ### Start dashboard
 
