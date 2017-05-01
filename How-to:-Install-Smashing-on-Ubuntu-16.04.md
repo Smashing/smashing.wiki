@@ -1,6 +1,4 @@
-This guide will take you through the steps required in order to get smashing running on a **fresh installation of [Ubuntu 16.04 LTS](https://www.ubuntu.com/download/server)**.
-
-_Note: Replace all UPPER CASE text with your details._
+This guide will take you through the steps required in order to get smashing running on a fresh installation of [Ubuntu 16.04 LTS](https://www.ubuntu.com/download/server). _Note: Replace all UPPER CASE text with your details._
 
 ### Installing Smashing 
 
@@ -13,13 +11,13 @@ sudo apt-get install ruby ruby-dev build-essential nodejs
 
 NodeJS is one of the possible Javascript engines required by [execjs](https://github.com/sstephenson/execjs). You may try using one of the other choices too (untested).
 
-#### Gems
+#### Required gems
 
 ```sh
 sudo gem install smashing bundler
 ```
 
-Optional gems adding functionality to Smashing widgets
+#### Optional gems (adding functionality to Smashing widgets)
 
 ```sh
 sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger
