@@ -37,6 +37,14 @@ Go ahead and edit the `Gemfile` in your new project's folder and run
 bundle install
 ```
 
+**Ubuntu 14.04 note**: when you run into the error
+
+> Gem::InstallError: public_suffix requires Ruby version >= 2.0.
+> An error occurred while installing public_suffix (2.0.5), and Bundler cannot continue.
+> Make sure that gem install public_suffix -v '2.0.5' succeeds before bundling.
+
+try running `bundle install` again. [public_suffix](https://rubygems.org/gems/public_suffix) is a dependency of [addressable 2.5+](https://rubygems.org/gems/addressable) but we only need addressable 2.3. Thus addressable 2.4.0 will be installed and the error goes away.
+
 ### Start dashboard
 
 Run `smashing start` and you should be now be able to view your dashboard at `http://YOUR.SERVER.DNS.NAME:3030`
