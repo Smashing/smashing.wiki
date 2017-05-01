@@ -1,4 +1,4 @@
-This guide will take you through the steps required in order to get smashing running on a **fresh new-build of [Ubuntu 16.04.1 LTS](https://www.ubuntu.com/download/server)**.
+This guide will take you through the steps required in order to get smashing running on a **fresh installation of [Ubuntu 16.04 LTS](https://www.ubuntu.com/download/server)**.
 
 ***
 
