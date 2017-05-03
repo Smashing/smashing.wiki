@@ -28,7 +28,7 @@ sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_t
 ```sh
 mkdir ~/smashing-dashboards && cd ~/smashing-dashboards
 smashing new MY_PROJECT
-cd MY_PROJECT
+cd my_project
 ```
 
 Go ahead and edit the `Gemfile` in your new project's folder and run
