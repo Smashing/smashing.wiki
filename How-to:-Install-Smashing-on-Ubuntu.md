@@ -41,4 +41,4 @@ try running `bundle install` again. [public_suffix](https://rubygems.org/gems/pu
 
 ### Start dashboard
 
-Run `smashing start` and you should be now be able to view your dashboard at `http://YOUR.SERVER.DNS.NAME:3030`
+Run `smashing start` and you should be now be able to view your dashboard at `http://localhost:3030` or from extern `http://YOUR.SERVER.DNS.NAME:3030`
