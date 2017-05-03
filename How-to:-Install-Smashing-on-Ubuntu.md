@@ -17,12 +17,6 @@ NodeJS is one of the possible Javascript engines required by [execjs](https://gi
 sudo gem install smashing bundler
 ```
 
-#### Optional gems (adding functionality to Smashing widgets)
-
-```sh
-sudo gem install roo mysql2 htmlentities rdf-rdfxml xml-simple simple-rss tiny_tds httparty json nokogiri google-api-client puma passenger
-```
-
 ### Create Smashing project
 
 ```sh
