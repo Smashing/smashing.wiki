@@ -1,4 +1,4 @@
-This guide will take you through the steps required in order to get smashing running on a fresh installation of Ubuntu. This was tested using Ubuntu Server 14.04 LTS and Ubuntu 16.04 LTS but should also work for other recent Ubuntu versions including desktop versions. Replace all UPPER_CASE text with your details.
+This guide will take you through the steps required in order to get smashing running on a fresh installation of Ubuntu. This was tested using Ubuntu Server 14.04 LTS and Ubuntu 16.04 LTS but should also work for other recent Ubuntu versions including desktop versions.
 
 ### Installing Smashing 
 
@@ -21,8 +21,8 @@ sudo gem install smashing bundler
 
 ```sh
 mkdir ~/smashing-dashboards && cd ~/smashing-dashboards
-smashing new MY_PROJECT
-cd MY_PROJECT
+smashing new my_sample_dashboard
+cd my_sample_dashboard
 ```
 
 Go ahead and edit the `Gemfile` in your new project's folder and run
