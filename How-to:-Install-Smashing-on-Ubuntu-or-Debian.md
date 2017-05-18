@@ -1,4 +1,4 @@
-This guide will take you through the steps required in order to get smashing running on a fresh installation of Ubuntu. This was tested using Ubuntu Server 14.04 LTS and Ubuntu 16.04 LTS but should also work for other recent Ubuntu versions including desktop versions.
+This guide will take you through the steps required in order to get smashing running on a fresh installation of Ubuntu or Debian. This was tested using Ubuntu Server 14.04 LTS, Ubuntu 16.04 LTS and Debian Jessie but should also work for other recent Debian and Ubuntu versions including desktop versions.
 
 ### Installing Smashing 
 
