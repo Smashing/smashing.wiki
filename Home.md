@@ -22,10 +22,6 @@ Some requirements that are noteworthy:
 * **Be completely customizable**. We didn't want to be limited by the widgets that are available on other platforms. We also wanted all of our code to be in version control, and editable in whatever IDE we want.
 * **Keep instances of the same widget in sync**. Many online dashboards give unique ids for every widget instance you create. This means that if you want to update 3 identical widgets showing 'daily sales', you'll need to use the API to push the value to all 3 instances. With Smashing, identical widgets all have the same id, meaning less duplication, and complete synchrony across all dashboards.
 
-## [Getting Started](https://github.com/Smashing/smashing)
-
-Visit [the homepage](https://github.com/Smashing/smashing/wiki).
-
 ## [Additional Widgets](https://github.com/Smashing/smashing/wiki/Additional-Widgets)
 
 Here's [a list of awesome widgets](https://github.com/Smashing/smashing/wiki/Additional-Widgets) you can include in your dashboards. Feel free to add your own!
