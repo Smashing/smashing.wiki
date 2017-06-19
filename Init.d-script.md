@@ -48,3 +48,4 @@ esac
 exit 0
 
 ```
+Then follow instructions of your Linux distribution to enable it
