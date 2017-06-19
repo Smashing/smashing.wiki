@@ -7,6 +7,7 @@
   - [[How to: Change the default dashboard]]
   - [[How to: Run dashing on a sub path]]
   - [[How to: Run on a different port, or in production]]
+  - [[ Init.d script ]]
 * Security
   - [[How to: Add authentication]]
 * Troubleshooting
