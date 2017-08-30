@@ -14,7 +14,7 @@ This is a fork of dashing project which was created at Shopify for displaying cu
 
 ### Why use Smashing when there are plenty of cloud based dashboards out there?
 
-Good question! There are tons of great options available, such as [Geckoboard](http://www.geckoboard.com), [Dashku](http://dashku.com), and [Ducksboard](http://www.ducksboard.com). However, each have their own limitations.
+Good question! There are tons of great options available, such as [Geckoboard](http://www.geckoboard.com) and [Dashku](http://dashku.com). However, each have their own limitations.
 
 Some requirements that are noteworthy:
 
