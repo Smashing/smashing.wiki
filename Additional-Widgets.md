@@ -13,6 +13,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Aare Temperature](https://github.com/lbischof/dashing-aare-temperatur) | Displays the current temperature of the swiss Aare river | [lbischof](https://github.com/lbischof) |
 | [Advent Calendar](https://github.com/BlackPepperSoftware/dashing-advent) | Displays advent images in December in front of a snowy background | [matthewgerrard](https://github.com/matthewgerrard) @ [Black Pepper](https://github.com/BlackPepperSoftware)|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz) |
+| [Airparif](https://gist.github.com/ChadiEM/688c9a1a135fcebbbb3332e9cd8e8c82) | Airparif Map and Pollution Index in Paris & Ile de France | [ChadiEM](https://github.com/ChadiEM) |
 | [Airnow](https://gist.github.com/charlesrg/f8246808b73f872d631e41336d1b05b7) | Dispaly Air Quality Index report from Airnow.gov | [charlesrg](https://github.com/charlesrg) |
 | [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
 | [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
