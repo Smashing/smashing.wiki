@@ -159,9 +159,9 @@ configure do
     auth = request.env['omniauth.auth']
 
     client = Octokit::Client.new access_token: auth['credentials']['token']
-    user_orgs = client.user.rels[:organizations].get.data
+    user_orgs = client.organization_memberships
 
-    if user_orgs.any? { |org| org.id == organization_id }
+    if user_orgs.any? { |org| org.organization.id == organization_id }
       session[:user_id] = auth['info']['email']
       redirect '/'
     else
