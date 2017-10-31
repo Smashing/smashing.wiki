@@ -184,6 +184,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
+| [MongoDb Stats](https://github.com/amalfra/dashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
 | [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli] (https://github.com/simoneb) |
 | [MQTT](https://gist.github.com/jmb/ac36d16a5180c3d2032a) | Dashing job to subscribe to [MQTT](http://mqtt.org) data | [jmb](https://github.com/jmb) |
