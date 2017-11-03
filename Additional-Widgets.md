@@ -91,8 +91,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
 | [Forecast.io w/ Climacons](https://gist.github.com/ysim/6768311) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
-| [Foursquare Widget] (https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
-| [Foursquare chekins widget] (https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
+| [Foursquare Widget](https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
+| [Foursquare checkins widget](https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
 | [Freeday Countdown](https://gist.github.com/Brunas/3f4a08fe875f9bcb883f) | Countdown till next freeday, e.g. weekend or bank holiday | [Brunas](https://github.com/Brunas) |
 | [FreeSwitch](https://gist.github.com/mestizo/2b283adcd7542ca90d95a06b928de483) | Display Freeswitch Statistics | [Mestizo](https://github.com/mestizo) |
@@ -114,10 +114,10 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 |[GitLab Group Open Merge Requests](https://gist.github.com/matt-snider/11317ce6e6b11163e12d) | Displays all currently open MRs across a GitLab group | [matt-snider](https://github.com/matt-snider)
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
-| [Google Calendar] (https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
-| [Google Calendar] (https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
-| [Google Calendar] (https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from the calendar's private address | [Jason Yeo](https://github.com/jsyeo) |
-| [Google Calendar Attendees] (https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
+| [Google Calendar](https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
+| [Google Calendar](https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
+| [Google Calendar](https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from the calendar's private address | [Jason Yeo](https://github.com/jsyeo) |
+| [Google Calendar Attendees](https://gist.github.com/blackjid/2f0b6010d6ffab479d61) | Google Calendar event attendees widget | [blackjid](https://github.com/blackjid) @ [platanus](https://github.com/platanus) |
 | [Google Maps](https://github.com/andmcgregor/dashing-map) | Google Map widget with custom colors | [andmcgregor](https://github.com/andmcgregor) |
 | [Google Spreadsheet](https://gist.github.com/a-know/e0ad37c2e137d2da0916) | Get and Show cell's value of Google Spreadsheet | [a-know](https://github.com/a-know) |
 | [Google Spreadsheet Widget](https://github.com/mtempel/spreadsheetDemo) | Shows a complete spreadsheet in your dashboard | [mtempel](https://github.com/mtempel) |
@@ -136,12 +136,12 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Hadoop_dfs_stats]( https://gist.github.com/dfaa3c84e36c9e5dad42) | Hadoop DFS stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [hadoop_job_tracker_stats]( https://gist.github.com/663025b174cc5d8bf486) | Hadoop job tracker stats Dashbord| [Juned Memon](https://github.com/junaid18183) |
 | [Elastic_search]( https://gist.github.com/1a323e86edc1e61b16ddb05cbcd5a50a) | Elastic search Dashbord| [Juned Memon](https://github.com/junaid18183) |
-| [Elasticsearch marvel] (https://github.com/sterchelen/elasticsearch_dashing_module) | Health Elasticsearch monitorer | [Sterchele Nicolas] (https://github.com/sterchelen) |
+| [Elasticsearch marvel](https://github.com/sterchelen/elasticsearch_dashing_module) | Health Elasticsearch monitorer | [Sterchele Nicolas](https://github.com/sterchelen) |
 | [HAMWeather.com weather](https://gist.github.com/Brunas/ad6b7493902145b54a8c) | Extended weather widget using HAMWeather.com | [Brunas](https://github.com/Brunas) |
 | [Haproxy](https://github.com/rstruber/dashing-haproxy) | Dashboard for haproxy overall status and down hosts. | [Ryan Struber](https://github.com/rstruber) |
 | [Hatena Bookmark Favorites List](https://gist.github.com/a-know/0246e1156b391973cf8f) | Displays [Hatena Bookmark](http://b.hatena.ne.jp/) Favorites List of user you specified. | [a-know](https://github.com/a-know) |
 | [Havag Info](https://gist.github.com/stefan-walluhn/8c617513b6188547a864) | Displays departure times of trams and buses in Halle (Saale), Germany | [Terminal.21](http://www.terminal21.de) |
-| [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else] (https://github.com/aelse) |
+| [Health](https://github.com/aelse/dashing-health) | A widget to display warning and critical error counts. | [Alexander Else](https://github.com/aelse) |
 | [Helpscout](https://gist.github.com/synoptase/1f4802bec625f65bc32f) | Displays the number of open tickets in a mailbox | [synoptase](https://github.com/synoptase) |
 | [Heroku Dynos](https://gist.github.com/adamtrousdale/e8c7cc339563af3e8d62dae3ec0b1657) | Displays number of active Heroku dynos | [Adam Trousdale](https://github.com/adamtrousdale) |
 | [Heroku Status](https://gist.github.com/bhankus/6828887) | Shows Heroku status | [bhankus](https://gist.github.com/bhankus) |
@@ -186,13 +186,13 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
 | [MongoDb Stats](https://github.com/amalfra/dashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
 | [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
-| [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli] (https://github.com/simoneb) |
+| [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli](https://github.com/simoneb) |
 | [MQTT](https://gist.github.com/jmb/ac36d16a5180c3d2032a) | Dashing job to subscribe to [MQTT](http://mqtt.org) data | [jmb](https://github.com/jmb) |
-| [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else] (https://github.com/aelse) |
+| [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else](https://github.com/aelse) |
 | [Nagios-Check_MK](https://github.com/derrybarry/nagios-check_MK) | Check_MK cpu/disk data | [Barry Tracey](https://github.com/derrybarry) |
-| [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel] (https://github.com/jsinghsamuel/) |
+| [Nagios XI](https://github.com/jsinghsamuel/Dashing-Nagiosxi) | Display Overall and Detailed Host/Service Status | [Jayasingh Samuel](https://github.com/jsinghsamuel/) |
 | [National Rail Live Data](https://github.com/Smittey/Dashional-Rail) | Dashional Rail - Live train schedule updates from National Rail for a specified station | [Smittey](https://github.com/Smittey) |
-| [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez] (https://github.com/Eric-Gonzalez) |
+| [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez](https://github.com/Eric-Gonzalez) |
 | [netatmo](https://github.com/olf/dashing_netatmo) | measurements from your netatmo personal weather station | [Olf](https://github.com/olf) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [Newrelic Insights](https://gist.github.com/jamesmoriarty/9f743c5f130e46fe497d) | Newrelic Insights Query | [jamesmoriarty](https://github.com/jamesmoriarty) |
@@ -244,7 +244,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Semaphore Branch Status Monitor](https://gist.github.com/dragonai/bfa70e8e85a5f64b44aa) | Displays color-coded build statuses of all branches of a Semaphore repository | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
 | [Semaphore Single Branch Build Status](https://gist.github.com/dragonai/14b561fd3a8a112cb558) | Displays a single branch's build status and latest commit on Semaphore | [Shehmeer Jiwani](https://github.com/dragonai) |
-| [Sensu](https://github.com/mrichar1/dashing-sensu) | Display Sensu alerts | [Matthew Richardson] (https://github.com/mrichar1) |
+| [Sensu](https://github.com/mrichar1/dashing-sensu) | Display Sensu alerts | [Matthew Richardson](https://github.com/mrichar1) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
 | [Server Status Squares](https://gist.github.com/welsh/9588819) | Display status of servers using squares | [Welsh](https://github.com/welsh) |
@@ -273,8 +273,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [StatusPage.io](https://github.com/warrenguy/dashing-statuspageio) | Display status of a service using the StatusPage.io status page service. e.g. Linode, New Relic, Travis CI, and many others. | [Warren Guy](https://warrenguy.me) |
 | [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
 | [Stripe Stats](https://github.com/willjohnson/dashing-stripe-stats) | Display number of customers and monthly revenue from Stripe. | [Will Johnson](https://github.com/willjohnson) |
-| [Subway Info] (https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan] (https://github.com/parthibanloganathan) |
-| [Table] (https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero] (https://github.com/nick123pig) |
+| [Subway Info](https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan](https://github.com/parthibanloganathan) |
+| [Table](https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero](https://github.com/nick123pig) |
 | [TeamCity](https://github.com/DefactoSoftware/dashing-widgets/tree/master/teamcity) | Display TeamCity CI build status | [Jurre Stender](https://github.com/jurre) |
 | [TeamCity Grouped](https://gist.github.com/makepanic/a87e96dfd21583b96eb3) | TeamCity CI build status with grouped output | [makepanic](https://gist.github.com/makepanic) |
 | [TeamCity Grouped Extended](https://gist.github.com/jimmirra/76272c91b70ec8ee372b) | Extended TeamCity CI build status with grouped output to add username and under investigation builds. | [jimmirra](https://gist.github.com/jimmirra) |
