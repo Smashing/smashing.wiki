@@ -100,6 +100,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [FridayBeer](https://gist.github.com/mr-deamon/10736460) | Show your need for a friday-afternoon beer | [mr-deamon](https://github.com/mr-deamon)
 | [FullPie chart](https://gist.github.com/mattia72/8168893) | Show awesome pie charts with ease | [mattia72](https://github.com/mattia72) |
 | [Fullscreen Mode](https://gist.github.com/tylermauthe/75e70a7bc4ae7c237453) | Hotkey for Fullscreen Mode | [tylermauthe](https://github.com/tylermauthe) |
+| [GDAX Spot Rate - BTC](https://gist.github.com/Skeyelab/0ac67047b7fdbc5bfb835dd929397d36) | Fetches a real time BTC rate from GDAX's public API | [Eric Dahl](https://github.com/Skeyelab) |
 | [GDAX Spot Rate - ETH](https://gist.github.com/Skeyelab/19880011b1a9f9912b5823fc3e281cb0) | Fetches a real time ETH rate from GDAX's public API | [Eric Dahl](https://github.com/Skeyelab) |
 | [GDAX Spot Rate - LTC](https://gist.github.com/Skeyelab/53de74d820f5cd4fd67119f06818c367) | Fetches a real time LTC rate from GDAX's public API | [Eric Dahl](https://github.com/Skeyelab) |
 | [GitHub Next Milestone](https://gist.github.com/jwalton/6499159) | Show next GitHub Milestone and due date | [Benbria](https://github.com/benbria) |
