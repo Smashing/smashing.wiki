@@ -231,6 +231,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Radar Chart](https://github.com/jorgemorgado/dashing-radarchart) | Simple widget to render radar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
+| [RATP (Parisian Public Transport)](https://gist.github.com/ChadiEM/bc4014fa61f08b31f3d42a5e78c49d9b) | Display the timings of the provided public transport lines in Paris/Île-de-France | [ChadiEM](https://github.com/ChadiEM) |
 | [Reddit](https://gist.github.com/kevinquillen/5695037) | Display top 5 posts/score/comment count per subreddit(s) of your choosing | [kevinquillen](https://gist.github.com/kevinquillen/5695037)
 | [Redis](https://github.com/atatus/dashing-redis) | Display the number of connected clients and instance memory usage. | [Fizer Khan](https://github.com/fizerkhan), [Wan Qi Chen](https://github.com/wa0x6e) |
 | [Redmine Ticket Counts](https://gist.github.com/jmibanez/ccfa6add0f4c359a9978) | Display and cycle through ticket counts per priority on a project in Redmine | [jmibanez](https://github.com/jmibanez) |
