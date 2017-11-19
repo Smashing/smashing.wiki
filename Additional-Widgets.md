@@ -229,6 +229,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [PuppetDB Stats](https://gist.github.com/bitflingr/a49981b299dff184c04a) | PuppetDB Stats | [bitflingr](https://github.com/bitflingr) |
 | [PuppetDB Stats HTTPS](https://gist.github.com/pszypowicz/bc07528ed7ae79bf49aa) | PuppetDB Stats (HTTPS) | [pszypowicz](https://github.com/pszypowicz) |
 | [Radar Chart](https://github.com/jorgemorgado/dashing-radarchart) | Simple widget to render radar charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Radar Widget](https://github.com/jesse-alvey/radar-widget) | Show regional (USA) radar image from NOAA's National Weather Service | [Jesse Alvey](https://github.com/jesse-alvey) |
 | [RandomAww](https://gist.github.com/chelsea/5641535) | Display a random cute picture | [chelsea](https://github.com/chelsea) |
 | [Random Reddit](https://gist.github.com/bennycwong/5ee7a3788cf219484880) | Display a random picture from subreddit | [bennycwong](https://github.com/bennycwong) |
 | [RATP (Parisian Public Transport)](https://gist.github.com/ChadiEM/bc4014fa61f08b31f3d42a5e78c49d9b) | Display the timings of the provided public transport lines in Paris/Île-de-France | [ChadiEM](https://github.com/ChadiEM) |
