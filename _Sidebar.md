@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Additional Widgets]]
 * [[Dashing Workshop]]
-* Installation
+* [[Installation]]
   - [[How to: Install Smashing on Ubuntu or Debian]]
 * Configuration
   - [[How to: Change the default dashboard]]
