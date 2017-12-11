@@ -2,8 +2,8 @@
 
 Official docs are hard to come by.
 
-DigitalOcean publishes guides on Install Ruby on CentOS 7 but that one's using rbenv
-Install newer Ruby via RPM
+- DigitalOcean publishes guides on [Install Ruby on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-centos-7) but that one's using `rbenv`
+- [Install newer Ruby via RPM](http://dangphuongnam.com/article/9/how-to-install-ruby-and-rails-on-centos-7-via-rpm)
 
 # Ubuntu 16.04
 
