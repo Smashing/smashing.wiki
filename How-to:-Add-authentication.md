@@ -79,33 +79,36 @@ end
 
 Make sure to add the following to your Gemfile.
 ```
-gem 'omniauth-google-apps'
+gem 'omniauth-google-oauth2'
 ```
+
+[Follow the instructions](https://github.com/zquestz/omniauth-google-oauth2#google-api-setup) to obtain a Google Client ID and Secret.
+
 Here is a sample `config.ru` file that enables Google Apps auth.  
 
 ```ruby
-require 'openid/store/filesystem'
-require 'omniauth/strategies/google_apps'
+require 'omniauth/google_oauth2'
 require 'dashing'
 
 configure do
-  set :auth_token, 'YOUR_AUTH_TOKEN'
+  use Rack::Session::Cookie, secret: 'SOME_SECRET'
+
+  # See http://www.sinatrarb.com/intro.html > Available Template Languages on
+  # how to add additional template languages.
+  set :template_languages, %i[html erb]
 
   helpers do
-
     def protected!
       redirect '/auth/g' unless session[:user_id]
     end
-
   end
 
-  use Rack::Session::Cookie
   use OmniAuth::Builder do
-    provider :google_apps, :store => OpenID::Store::Filesystem.new('./tmp'), :name => 'g', :domain => 'YOURDOMAIN.com'
+    provider :google_oauth2, 'YOUR_GOOGLE_CLIENT_ID', 'YOUR_GOOGLE_SECRET', name: 'g', hd: 'YOURDOMAIN.com'
   end
 
-  post '/auth/g/callback' do
-    if auth = request.env['omniauth.auth'] 
+  get '/auth/g/callback' do
+    if auth = request.env['omniauth.auth']
       session[:user_id] = auth['info']['email']
       redirect '/'
     else
