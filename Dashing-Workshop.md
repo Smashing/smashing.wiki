@@ -1,32 +1,30 @@
 Exciting new update: Watch it performed in person at Monitorama 2014 https://vimeo.com/95307499
 
-More documentation can be found at: http://dashing.io/ 
+Note: Smashing runs best on UNIX. I recommend you try it in a VM if you're on windows.
 
-Note: Dashing runs best on UNIX. I recommend you try it in a VM if you're on windows.
-
-## Le Part 1
+## Part 1
 
 Install the gem from command line. Make sure you have Ruby 1.9+  
-`$ gem install dashing`
+`$ gem install smashing`
 
-## Le Part 2
+## Part 2
 
 Create a new project:  
-`$ dashing new monitorama`
+`$ smashing new monitorama`
 
 Change your directory to `monitorama`, and bundle gems:  
 `$ bundle`  
 Note:_If it's complaining, you might not have bundler (the ruby package manager) installed. "gem install bundler" should do the trick_
 
 Start the Server:  
-`$ dashing start`
+`$ smashing start`
 
 Go to `http://localhost:3030` and enjoy!
 
-## Le Part 3
+## Part 3
 
 Create a dashboard called 'ops':  
-`$ dashing generate dashboard ops`
+`$ smashing generate dashboard ops`
 
 Have a look at the file that was just created in /dashboards/ops.erb
 
@@ -36,7 +34,7 @@ Let's say we want to create a widget that alerts us on things...
 In `dashboards/ops.erb`, change the `data-view="Text"` on line 4 to `data-view="Alert"`.  
 
 We will need to create a widget of type `Alert`:  
-`$ dashing generate widget alert`
+`$ smashing generate widget alert`
 
 Go in `/widgets/alert/alert.scss` and add a background colour to the widget:  
 ```css
@@ -87,10 +85,10 @@ In `alert.scss`, add a danger class (DAAAANGER ZOOOONE):
 
 Try cURLing the API again but with different values. If the value is higher than 300, then the widget should be red!
 
-## Le Part 4: Job Creation
+## Part 4: Job Creation
 
 Create a new job:  
-`$ dashing generate job ops`
+`$ smashing generate job ops`
 
 Change the file in `jobs/ops.rb` to this:  
 ```ruby 
@@ -104,11 +102,11 @@ Restart the server, and watch the widget update!
 
 Let's make our widget animate! Add this to the bottom of `alert.coffee`:   
 ```
-@accessor 'value', Dashing.AnimatedValue
+@accessor 'value', smashing.AnimatedValue
 ```
-_Note: Chrome is sometimes weird, and it's possible that your browser isn't showing the number anymore in the widget. If that's the case load dashing in a brand new tab to clear the cache._
+_Note: Chrome is sometimes weird, and it's possible that your browser isn't showing the number anymore in the widget. If that's the case load smashing in a brand new tab to clear the cache._
 
-## Le Part 5
+## Part 5
 
 Duplicate the widget code from `ops.erb` so that you have 2 of the same widget on the dashboard.
 ```html
@@ -194,7 +192,7 @@ We can then specify the threshold on each widget instance in `ops.erb`
 
 Now just for fun, move the widgets around, and "save the layout"
 
-## Le Part 6
+## Part 6
 
 Let's commit what we've done.  
 * `$ git init`
@@ -206,8 +204,4 @@ And let's put it on heroku!
 * `$ heroku create`  
 * `$ git push heroku master`  
 
-While you wait for the deploy, check out some of the awesome widgets that are available: https://github.com/Shopify/dashing/wiki/Additional-Widgets
-
-
-Oh, and if you'd like to make cool projects like Dashing, or you want to work with a top notch ops group,  [come work at Shopify](http://www.shopify.ca/careers)
-
+While you wait for the deploy, check out some of the awesome widgets that are available: https://github.com/Smashing/smashing/wiki/Additional-Widgets
