@@ -252,6 +252,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
 | [Semaphore Single Branch Build Status](https://gist.github.com/dragonai/14b561fd3a8a112cb558) | Displays a single branch's build status and latest commit on Semaphore | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Sensu](https://github.com/mrichar1/dashing-sensu) | Display Sensu alerts | [Matthew Richardson](https://github.com/mrichar1) |
+| [Sentry](https://github.com/wingleung/dashing-sentry) | Display Top 5 Sentry errors | [Wing Leung](https://github.com/wingleung) |
 | [Server Density](https://gist.github.com/johnwards/5697369) | Display current server density alerts | [johnwards](https://github.com/johnwards) |
 | [Server Status](https://gist.github.com/willjohnson/6313986) | Display status of servers | [Will Johnson](https://github.com/willjohnson) |
 | [Server Status Squares](https://gist.github.com/welsh/9588819) | Display status of servers using squares | [Welsh](https://github.com/welsh) |
