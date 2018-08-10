@@ -258,7 +258,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Server Status Squares](https://gist.github.com/welsh/9588819) | Display status of servers using squares | [Welsh](https://github.com/welsh) |
 | [ServiceNow Meter](https://gist.github.com/patrobinson/4f3a62c052e7952c222d) | Display number of results from a ServiceNow query | [patrobinson](https://github.com/patrobinson) |
 | [Shopify Data](https://gist.github.com/myjanky/547b46be893f3cd6c62b077027cb3122) | Display number of orders or any other data| [myjanky](https://github.com/myjanky) |
-| [Shoutbox](https://gist.github.com/georgeyord/3401cd33d5375bbac81d) _(Github [repo](https://github.com/georgeyord/dashing-shoutbox))_ | Shoutbox to share messages with Dahoboard viewers | [georgeyord](http://github.com/georgeyord)
+| [Shoutbox](https://gist.github.com/georgeyord/3401cd33d5375bbac81d) _(Github [repo](https://github.com/georgeyord/dashing-shoutbox))_ | Shoutbox to share messages with dashboard viewers | [georgeyord](http://github.com/georgeyord)
 | [Sidekiq](https://gist.github.com/pallan/57f778cace40fd56fb4d) | Display stats for a Sidekiq Background system | [pallan](http://github.com/pallan)
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [Slack User Presence](https://gist.github.com/machadolab/c948672c4a6855c48a596dd4fbbb9646) | Show Slack user presence | [machadolab](https://github.com/machadolab) |
