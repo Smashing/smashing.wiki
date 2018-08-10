@@ -102,7 +102,7 @@ Restart the server, and watch the widget update!
 
 Let's make our widget animate! Add this to the bottom of `alert.coffee`:   
 ```
-@accessor 'value', smashing.AnimatedValue
+@accessor 'value', Dashing.AnimatedValue
 ```
 _Note: Chrome is sometimes weird, and it's possible that your browser isn't showing the number anymore in the widget. If that's the case load smashing in a brand new tab to clear the cache._
 
