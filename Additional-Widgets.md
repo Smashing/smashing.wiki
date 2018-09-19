@@ -50,7 +50,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Repository Statistics](https://gist.github.com/jsturdevant/15a542122b198449903d) | Displays Last Activity, Open Issues, Open Pulls, Forks, and Watchers for a given set of Bitbucket repositories. | [Jon Sturdevant](https://github.com/jsturdevant) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
-| [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e)
+| [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) |
+| [Bubble Chart](https://github.com/jorgemorgado/dashing-bubblechart) | Simple widget to render bubble charts on Dashing | [Jorge Morgado](https://github.com/Jorge morgado) |
 | [Build Window](https://github.com/rouanw/build-window) | Displays the status of your latest CI builds and the percentage of recent builds that have passed. Supports Jenkins, TeamCity, Travis, Go CD and Bamboo. | [Rouan Wilsenach](https://github.com/rouanw) |
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
 | [Campaign Monitor Widget](https://github.com/Garrettogrady/dashing-CampaignMonitor) | Mail stats from Campaign Monitor | [Garrett O'Grady](https://github.com/garrettogrady) |
