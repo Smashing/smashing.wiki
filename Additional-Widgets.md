@@ -134,6 +134,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Google Play Advanced](https://gist.github.com/tfohlmeister/5781087) | Google Play market statistics with advanced list support| [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Visualizations Column Chart](https://gist.github.com/machadolab/e12f31bf7e6a602f3229) | Draw nice column charts using Google Visualizations library| [machadolab](https://github.com/machadolab) |
 | [Google Visualizations Gauge](https://gist.github.com/machadolab/cf869c0ceb7ef8e086ff) | Draw nice gauges on the dashboard | [machadolab](https://github.com/machadolab) |
+| [Google Visualizations Geo Chart](https://gist.github.com/halfordfan/ad8bb111e41e00ed76ecfbe900a81d22) | Draw geographic heap maps using Google Visualizations library| [halfordfan](https://github.com/halfordfan) |
 | [Google Visualizations Line Chart](https://gist.github.com/lizer/bfb71771537e437618c8) | Draw nice line charts on the dashboard | [lizer](https://gist.github.com/lizer) |
 | [Google Visualizations Pie Chart](https://gist.github.com/machadolab/b6929c1b913a9f62b12a) | Draw nice pie charts on the dashboard | [machadolab](https://github.com/machadolab) |
 | [Graphite Metrics Widget](https://github.com/edasque/graphite-text-widget) | Displays Graphite metric via text, changerate & sparkline widget | [edasque](https://github.com/edasque) |
