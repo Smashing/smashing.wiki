@@ -334,6 +334,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Xively](https://gist.github.com/jakthom/6e3b9cfdfcdb69f7b9c2) | Displays IOT data from Xively | [jakthom](https://github.com/jakthom) |
 | [Yahoo Stock Quote](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/yahoo_stockquote.rb) | Yahoo Stock Quote | [ephigenia](https://github.com/Ephigenia) |
 | [Yahoo Weather](https://github.com/danillotuhumury/klimato-dashing-widget) | Displays weather information using Climacons. | [danillotuhumury](https://github.com/danillotuhumury) |
+| [Yahoo Weather](https://github.com/alexanderbecher/klimato-dashing-widget) | Displays weather information and forecasts using Climacons. Uses yahoo's new api with OAuth. | [alexanderbecher](https://github.com/alexanderbecher) |
 | [Youtube Channel Stats](https://gist.github.com/nicknmejia/0651bb456dd3e62042ee) | Super simple dashing widget for displaying your youtube channels stats| [nicknmejia](https://github.com/nicknmejia) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
 | [Youtube Player](https://gist.github.com/akalyaev/e0f95d603a2f83a0c73e) | Dashing widget to play video from Youtube | [Anton Kalyaev](https://github.com/akalyaev) |
