@@ -33,6 +33,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Atlassian JIRA Sprint Progress Meter](https://gist.github.com/dragonai/a1dae02d476f6055f82a) | Displays a progress meter for your current JIRA sprint| [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Atlassian JIRA sprint single status information](https://github.com/jaracoll/SmashingSingleStatusSprintInformation) | Displays useful information of a sprint status column | [Fulgencio Jara](https://github.com/jaracoll) |
 | [Atlassian JIRA sprint board status](https://github.com/jaracoll/SmashingSprintBoardStatus) | Displays useful information the whole sprint status | [Fulgencio Jara](https://github.com/jaracoll) |
+| [Availtec Bus Arrivals](https://github.com/line72/smashing-availtec) | Real time arrival estimates of buses. Works with any city's system that utilizes Availtec for tracking | [line72](https://github.com/line72) |
 | [AWS CloudWatch](https://gist.github.com/s0enke/68b3288bd1cbec3336ad) | Arbitrary CloudWatch graphs in Dashing | [s0enke](https://github.com/s0enke) |
 | [AWS CloudWatch NewRelic Docker all in one](https://gist.github.com/shineyear/355d1ae38dd43d6ff092) | Integration of cloudwatch newrelic docker monitor | [shineyear](https://github.com/shineyear) |
 | [Bacula widget](https://gist.github.com/visibilityspots/c28ec9f53fb2753a3c85) | Displays the bacula state of your backup environment | [visibilityspots](https://github.com/visibilityspots) |
