@@ -1,6 +1,6 @@
 ## Overview
 
-To leverage an existing code base or separate the dashboard from the data source using only an HTTP connection, it may be desirable to POST data to the widgets easily using PHP.
+To leverage an existing code base or separate the dashboard from the data source using only an HTTP connection, it may be desirable to POST data to the widgets easily using PHP's curl() functions.
 
 ## Setup
 
