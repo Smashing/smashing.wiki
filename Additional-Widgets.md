@@ -15,7 +15,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz) |
 | [Airparif](https://gist.github.com/ChadiEM/688c9a1a135fcebbbb3332e9cd8e8c82) | Airparif Map and Pollution Index in Paris & Ile de France | [ChadiEM](https://github.com/ChadiEM) |
 | [Airnow](https://gist.github.com/charlesrg/f8246808b73f872d631e41336d1b05b7) | Dispaly Air Quality Index report from Airnow.gov | [charlesrg](https://github.com/charlesrg) |
-| [Analog Clock](https://gist.github.com/YuriKazakov/c85f8cbde7235105dd16)| An analog clock to display the current time| [Jonas Schmidt](https://github.com/YuriKazakov) |
 | [Analog Clock Beautiful](https://github.com/jorgemorgado/dashing-analog-clock) | A beautiful and scalable analog clock | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Android Google Play Dashing Widget](https://gist.github.com/x2on/7007757c222aacbd102b) | Dashing Widget for displaying current Google Play Ratings| [Felix Schulze](https://github.com/x2on) @ [AutoScout24](https://github.com/AutoScout24) |
 | [Android Google Play Market](https://gist.github.com/eckolancer/48625c07d1820c875f75) | Android Google Play Market application score and voter count| [Chris Barry](https://github.com/Eckolancer) |
@@ -46,9 +45,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [B-Cycle Bikes Available](https://gist.github.com/stephenyeargin/7678371) | Get bikes and docks available for B-cycle (bike sharing service) | [Stephen](https://github.com/stephenyeargin) |
 | [Betaseries](https://github.com/a5e/dashing-betaseries) | tv-shows airing next retrieved from betaseries | [Antoine](https://github.com/a5e) |
 | [Big Image](https://gist.github.com/jwalton/7916168) | Scale an image to fit in the widget | [Benbria](https://github.com/benbria) |
-| [Bitbucket Commit Counter](https://github.com/SocialbitGmbH/DashingBitBucketCommitCountWidget) | Bitbucket commit counter | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
-| [Bitbucket Commit Counter (per year)](https://github.com/SocialbitGmbH/DashingBitBucketCommitYearCountWidget) | Bitbucket commit counter (per year) | [SocialbitGmbH](https://github.com/SocialbitGmbH) |
-| [Bitbucket Repository Counter](https://github.com/SocialbitGmbH/DashingBitBucketRepositoryCountWidget) | Bitbucket Repository Counter| [SocialbitGmbH](https://github.com/SocialbitGmbH) |
 | [Bitbucket Repository Statistics](https://gist.github.com/jsturdevant/15a542122b198449903d) | Displays Last Activity, Open Issues, Open Pulls, Forks, and Watchers for a given set of Bitbucket repositories. | [Jon Sturdevant](https://github.com/jsturdevant) |
 | [Bitbucket User Followers](https://gist.github.com/jeroenbegyn/5385092) | Users followers from Bitbucket | [jeroenbegyn](https://github.com/jeroenbegyn) |
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) |
@@ -65,7 +61,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [CircleCI (List)](https://gist.github.com/petehamilton/5494590) | Circle CI Project Build Statuses | [Pete Hamilton](https://github.com/petehamilton) |
 | [CircleCI: Forecast](https://github.com/mtchavez/dashing-circleci) | Circle CI Project Status Forecast| [Chavez](https://github.com/mtchavez) |
 | [Classy](https://gist.github.com/bennacer860/853691aed8b9a4cbc535)| Online and mobile fundraising platform|[Rafik Bennacer](https://github.com/bennacer860) |
-| [Cloudability](https://gist.github.com/ColbyAley/6181160) | Cloudability monthly spend | [Colby Aley](https://github.com/ColbyAley) |
 | [Code Climate](https://gist.github.com/dgehrett/6829168) | Code Climate GPA | [dgehrett](https://gist.github.com/dgehrett) |
 | [Code Climate](https://github.com/Edools/dashing-codeclimate) | Code Climate widget | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Codecov](https://github.com/ParkWhiz/codecov_list) | Codecov list of status and trends in test coverage | [Mike Bueti](https://github.com/mbueti) |
@@ -79,8 +74,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Daily XKCD](https://gist.github.com/matt-snider/fd453f2c31a9d0131c52) | Daily XKCD comic retrieved from http://xkcd.com/ | [matt-snider](https://github.com/matt-snider) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
-| [Discovergy](https://github.com/olf/dashing_discovergy) | monitor your home's power consumption when using a Discovergy SmartMeter [API](https://my.discovergy.com/json/Api/help) | [Olf](https://github.com/olf) |
-| [Disqus](http://blog.seanja.com/2012/11/dashing-widget-for-disqus-comment-count/) | Display Comment Count from Disqus | [SeanJA](https://github.com/seanja) |
 | [Docker Hub](https://gist.github.com/jonasrosland/47b71cb4920fb6df1a45) | Metrics such as stars and pulls from the Docker Hub | [jonasrosland](https://github.com/jonasrosland) |
 | [Doughnut Chart](https://github.com/jorgemorgado/dashing-doughnutchart) | Simple widget to render doughnut charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Dynamic Map](https://gist.github.com/SaMnCo/40619c7df84c873621e2) | Dynamically plots a Google Heatmap | [SaMnCo](https://github.com/SaMnCo) |
@@ -94,7 +87,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Fitbit](https://github.com/kevintuhumury/dashing-fitbit) | Displays your steps, calories, distance, battery level and more from Fitbit.com | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Font Awesome Icon](https://gist.github.com/tolleiv/da8fcf69316b1d16fcf6) | Font Awesome Icons | [tolleiv](https://github.com/tolleiv) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
-| [Forecast.io w/ Climacons](https://gist.github.com/ysim/6768311) | Displays extensive weather information from forecast.io with Climacons | [ysim](https://github.com/ysim) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
 | [Foursquare Widget](https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare checkins widget](https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
@@ -175,7 +167,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Jenkins Build Status](https://gist.github.com/joepadmiraal/33e0c2a7a7b00cc2e0aa) | Displays Jenkins overall build status | [joepadmiraal](https://gist.github.com/joepadmiraal) |
 | [Jenkins Build Status Traffic Light](https://github.com/servebox/jenkins_traffic_light_dashing_widget) | Displays Jenkins built status as a traffic light.  | [ServeBox](https://github.com/servebox) |
 | [Jenkins Last Commit](https://gist.github.com/kalenwatermeyer/9307200) | Displays information about last SCM commit for a Jenkins job | [kalenwatermeyer](https://gist.github.com/kalenwatermeyer) |
-| [Jenkins Test coverage](https://gist.github.com/akalyaev/6391422) | Displays information about test coverage of your Jenkins build | [Anton Kalyaev](https://github.com/akalyaev) |
 | [JQPlot Meter for Dashing](https://gist.github.com/ilikenwf/c54cd6709a769dd53b66) | Allows use of the JQPlot meter widget. More JQPlot widgets coming soon. | [ilikenwf](https://github.com/ilikenwf) |
 | [KACE K1000 Ticket Counter](https://gist.github.com/pwyliu/9633826) | Shows open ticket count for the KACE K1000 service desk | [Paul Liu](https://github.com/pwyliu) |
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
@@ -194,7 +185,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
 | [MongoDb Stats](https://github.com/amalfra/dashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
-| [Music Player](https://gist.github.com/akalyaev/6397587) | Dashing widget to play music. Awesome, right?! | [Anton Kalyaev](https://github.com/akalyaev) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli](https://github.com/simoneb) |
 | [MQTT](https://gist.github.com/jmb/ac36d16a5180c3d2032a) | Dashing job to subscribe to [MQTT](http://mqtt.org) data | [jmb](https://github.com/jmb) |
 | [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else](https://github.com/aelse) |
@@ -209,7 +199,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [News](https://gist.github.com/iainjmitchell/5271830) | Displays the latest BBC News top stories | [Iain Mitchell](https://github.com/iainjmitchell) |
 | [New York Subway](https://github.com/excepttheweasel/dashing-mta) | Displays the New York subway status from the MTA | [John Barker](https://github.com/excepttheweasel) |
 | [Nike+](https://github.com/danillotuhumury/nikeplus-dashing-widget) | Displays data of your last Nike+ activity | [danillotuhumury](https://github.com/danillotuhumury) |
-| [Ntile](https://gist.github.com/PareidoliaX/6757706) | Takes any timestamped data feed and displays the value for the current day (or defined time period) in statistical context. | [PareidoliaX](https://gist.github.com/PareidoliaX) |
 | [Number Status Service](https://gist.github.com/andrescolodrero/0ce0821fedca00d8a886) | Display Service Status and values | [andrescolodrero](https://gist.github.com/andrescolodrero) |
 | [OctoPrint](https://github.com/wolfspyre/dashing-octoprint) | Display stats from [OctoPrint](http://octoprint.org) | [Wolfspyre](https://github.com/wolfspyre) |
 | [OpsGenie Unacknowledged Alerts](https://gist.github.com/dragonai/83cf1aed44124ce7ac04) | Indicates whether there are any unacknowledged OpsGenie alerts | [Shehmeer Jiwani](https://github.com/dragonai) |
@@ -270,7 +259,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
 | [Slide Show](https://gist.github.com/Brunas/124c8ef19f67f4ebcfff) | Slide Show with image resizing | [Brunas](https://github.com/Brunas) |
 | [SNMPGraph](https://github.com/wolfspyre/dashing-snmpgraph) | Generate graphs of SNMP datasources configurable via yaml files | [Wolfspyre](https://github.com/wolfspyre) |
-| [SNMP Interface Bandwidth](https://gist.github.com/radzima/5541229) | Display bandwidth utilization over time | [RAdzima](https://github.com/radzima) |
 | [SNMP Interface Percentage](https://gist.github.com/drolfe/c9164655ac94a3d43e35) | Display bandwidth percentage using all ruby | [DRolfe](https://github.com/drolfe) |
 | [Sonar](https://gist.github.com/EHadoux/5196209) | Display Sonar metrics | [EHadoux](https://github.com/ehadoux) |
 | [Sonar Secured](https://gist.github.com/aaronkaka/8491321) | Display and configure Sonar metrics for a secured or unsecured Sonar repository. | [Aaron Kaka](https://github.com/aaronkaka) |
@@ -302,7 +290,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Transilien Next Trains](https://framagit.org/tg/transilien_next_trains) | Next train departures and status for a favorite train station of Transilien (Paris main suburban railway network) | [Thomas G](https://framagit.org/tg) |
-| [Travis CI](https://github.com/zendesk/dashing_travisci) | Display Travis CI build status | [Zendesk](https://github.com/zendesk) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
 | [Tumblr](https://gist.github.com/cmourizard/b4388da77dbb8530631f) | Display quote from Tumblr blog | [Cédric Mourizard](https://github.com/cmourizard) |
 | [Twelve Hour Clock](https://gist.github.com/jpo/6e2f80b4812c5b9474f3) | Displays the current time as a 12-hour clock. | [jpo](https://github.com/jpo)|
@@ -340,7 +327,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Yahoo Weather](https://github.com/alexanderbecher/klimato-dashing-widget) | Displays weather information and forecasts using Climacons. Uses yahoo's new api with OAuth. | [alexanderbecher](https://github.com/alexanderbecher) |
 | [Youtube Channel Stats](https://gist.github.com/nicknmejia/0651bb456dd3e62042ee) | Super simple dashing widget for displaying your youtube channels stats| [nicknmejia](https://github.com/nicknmejia) |
 | [Youtube Video Stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/youtube_video.rb) | Youtube Video Stats | [ephigenia](https://github.com/Ephigenia) |
-| [Youtube Player](https://gist.github.com/akalyaev/e0f95d603a2f83a0c73e) | Dashing widget to play video from Youtube | [Anton Kalyaev](https://github.com/akalyaev) |
 | [Youtube Playlist Stats](https://gist.github.com/jonasrosland/106829a06da0704a11fa) | Youtube Playlist Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
