@@ -1,4 +1,4 @@
-Smashing runs on [Thin](http://code.macournoyer.com/thin/) behind the scenes. That means that any config for running thin works.
+Smashing runs on [Thin](https://github.com/macournoyer/thin) behind the scenes. That means that any config for running thin works.
 Example:
 
 ```
