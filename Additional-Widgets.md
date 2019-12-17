@@ -50,7 +50,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Broadsoft Queue Count](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) | Call center Queue calls waiting | [Alsoongit](https://gist.github.com/Alsoongit/087d57fade4bf9f4c16e) |
 | [Bubble Chart](https://github.com/jorgemorgado/dashing-bubblechart) | Simple widget to render bubble charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
 | [Build Window](https://github.com/rouanw/build-window) | Displays the status of your latest CI builds and the percentage of recent builds that have passed. Supports Jenkins, TeamCity, Travis, Go CD and Bamboo. | [Rouan Wilsenach](https://github.com/rouanw) |
-| [Bullet Graph](https://github.com/rouanw/build-window) |Simple widget to render bullet graphs on Smashing  | [Cas Lubbers](https://github.com/CasLubbers) |
+| [Bullet Graph](https://github.com/CasLubbers/Smashing-bulletgraph) |Simple widget to render bullet graphs on Smashing  | [Cas Lubbers](https://github.com/CasLubbers) |
 | [Camera Widget](https://github.com/jchampy/camera-widget) | Displays and updates static jpeg images from IP security cameras | [Jake Champlin](https://github.com/jchampy) |
 | [Campaign Monitor Widget](https://github.com/Garrettogrady/dashing-CampaignMonitor) | Mail stats from Campaign Monitor | [Garrett O'Grady](https://github.com/garrettogrady) |
 | [Canada Map](https://gist.github.com/jrunge/e69c573adbd571696458) | Displays geo points in Canada |  [Josh Runge](https://github.com/jrunge) |
