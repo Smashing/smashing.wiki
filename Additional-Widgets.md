@@ -213,6 +213,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Pianobar](https://gist.github.com/kylejohnson/8789893) | Display song information from Pianobar, a Pandora client | [Kyle Johnson](https://github.com/kylejohnson) |
 | [Pie chart](https://gist.github.com/stevenleeg/6273841) | Show awesome pie charts with ease | [stevenleeg](https://github.com/stevenleeg) |
 | [Pie Chart](https://github.com/jorgemorgado/dashing-piechart) | Simple widget to render pie charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
+| [Ping](https://gist.github.com/pepitooo/4801f31b66981889bd550ba093755501 | Simple to show status of host ping | [pepitooo](https://github.com/pepitooo) |
 | [Pingdom](https://gist.github.com/james/5670035) | Displays a list of Pingdom statuses | [james](https://github.com/james) |
 | [Pingdom bundle](https://github.com/Edools/dashing-pingdom) | Bundle of Pingdom widgets including status and uptime | [Rafael Carvalho](https://github.com/carvalhorafael) |
 | [Pingdom Uptime](https://github.com/pydubreucq/dashing-pingdom-uptime) | Displays the mean of all or part uptime probes | [pydubreucq](https://github.com/pydubreucq) |
