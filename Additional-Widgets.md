@@ -184,6 +184,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Mandrill Mail](https://gist.github.com/dgehrett/6828656) | Mail stats from Mandrill | [dgehrett](https://gist.github.com/dgehrett) |
 | [Mandrill Daily Sent Mail Count](https://gist.github.com/VanessaHenderson/58217fcddb82eee2f843) | Compares mail sent today  with mail sent yesterday | [VanessaH](https://github.com/VanessaHenderson) |
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
+| [Microsoft To Do Integration](https://github.com/olyphar/wid-mstodo) | Authenticates with Azure AD and retrieves open tasks for current user from Microsoft To Do (successor of Wunderlist) | [olyphar](https://github.com/olyphar)
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
 | [MongoDb Stats](https://github.com/amalfra/dashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli](https://github.com/simoneb) |
