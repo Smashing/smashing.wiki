@@ -51,4 +51,4 @@ Here's [a list of awesome widgets](https://github.com/Smashing/smashing/wiki/Add
 
 ## Common Issues
 
-* Can't open more than # tabs: https://github.com/Dashing-io/dashing/issues/3
+* [Can't open more than # tabs](https://github.com/Dashing-io/dashing/issues/3)
