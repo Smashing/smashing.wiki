@@ -44,6 +44,7 @@ Here's [a list of awesome widgets](https://github.com/Smashing/smashing/wiki/Add
 * [How To: Prepare data for a graph widget](https://github.com/jessepinho/dashing-graph)
 * [[How To: Define a data model and store history data to database]]
 * [[How To: Drive Smashing widgets with PHP]]
+* [[Use Docker to run Smashing]]
 
 ## Great Resources
 
