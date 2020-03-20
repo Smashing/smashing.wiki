@@ -112,7 +112,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [GitHub Status](https://gist.github.com/iainjmitchell/5840161) | Displays the current status of GitHub | [Iain Mitchell](https://github.com/iainjmitchell)/[Ben Flowers](https://github.com/benoj) |
 | [GitHub User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/github_userinfo.rb) | User Info from GitHub | [ephigenia](https://github.com/Ephigenia) |
 | [GitHub Issues](https://gist.github.com/wadewilliams/f6e5e0354c3fb61fb910) | Displays number of GitHub issues, customizable by label | [Wade Williams](https://github.com/wadewilliams)
-| [GitHub Issues](https://gist.github.com/L3houx/0ae5ba381ac39f42c38425e04e7ed3f3) | Displays information about Issues in a table | [L3houx](https://github.com/l3houx)
+| [GitHub Issues](https://gist.github.com/L3houx/e12f2a5fcb27bfd28f55f3ccbc86d1b4) | Displays information about Issues in a table | [L3houx](https://github.com/l3houx)
 |[GitLab Group Open Merge Requests](https://gist.github.com/matt-snider/11317ce6e6b11163e12d) | Displays all currently open MRs across a GitLab group | [matt-snider](https://github.com/matt-snider)
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
