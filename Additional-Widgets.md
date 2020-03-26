@@ -116,6 +116,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 |[GitLab Group Open Merge Requests](https://gist.github.com/matt-snider/11317ce6e6b11163e12d) | Displays all currently open MRs across a GitLab group | [matt-snider](https://github.com/matt-snider)
 | [Gitlab issues and bugs](https://gist.github.com/joren/6318392) | Gitlab issues and bugs widget per project. | [joren](http://github.com/joren) |
 | [Gitlab repo + issue open](https://gist.github.com/Fiyorden/6020838) | Gitlab acces via API show a list of project and issues opened | [Fiyorden](https://github.com/Fiyorden) |
+| [Google Analytics Pages](https://gist.github.com/L3houx/79d9301ed4f0806f832bbedc6a43b385) | Displays information about Pages in a table | [L3houx](https://github.com/l3houx)
 | [Google Calendar](https://gist.github.com/tfohlmeister/5781087) | Google Calendar events widget with custom calendar colors | [tfohlmeister](https://github.com/tfohlmeister) |
 | [Google Calendar](https://gist.github.com/jmb/33ae3a33d6e8dbffd102) | Google Calendar events widget which uses API v3 to allow access to private calendars | [jmb](https://github.com/jmb) |
 | [Google Calendar](https://gist.github.com/jsyeo/39d3fde3afbffdd31093) | Google Calendar events widget that fetches events from the calendar's private address | [Jason Yeo](https://github.com/jsyeo) |
