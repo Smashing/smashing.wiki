@@ -1,5 +1,9 @@
 The best resource for deploying a gem to RubyGems is their guide about it: [Publishing your Gem](https://guides.rubygems.org/publishing/).
 
+## Permissions
+
+Another developer must grant you permission to publish gems in RubyGems. You can start by signing up [with RubyGems](https://rubygems.org/).
+
 ## Environment set up
 
 If you are using Ubuntu LTS (18.04) you can try the following.
