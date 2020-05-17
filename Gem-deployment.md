@@ -1,0 +1,24 @@
+The best resource for deploying a gem to RubyGems is their guide about it: [Publishing your Gem](https://guides.rubygems.org/publishing/).
+
+## Environment set up
+
+If you are using Ubuntu LTS (18.04) you can try the following.
+
+1. Install `rbenv`. [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-18-04) has a good tutorial for Ubuntu.
+2. Install [stable `ruby`](https://www.ruby-lang.org/en/downloads/) (at time of writing: `2.7.1`)
+
+e.g.
+
+`rbenv install 2.7.1`
+`rbenv global 2.7.1`
+
+3. Create symlinks for `ruby` and `gem` or add the `$HOME/.rbenv/versions/2.7.1/bin` directory to your `$PATH` environment variable.
+4. `gem install bundler`. This will install the Smashing gem dependencies, and you should be able to use `./bin/smashing` to run with the latest modifications.
+
+## Useful commands
+
+- `gem list`
+- `gem instal --user $gem`
+- `bundle install`
+- `irb` and then `require 'smashing'`
+
