@@ -21,8 +21,11 @@ e.g.
 
 ## Useful commands
 
+Commands are not in any special order. They may be useful when building or testing the Gem locally.
+
 - `gem list`
-- `gem instal --user $gem`
+- `gem install --user $gem`
 - `bundle install`
+- `gem build smashing.gemspec` && `gem install smashing-1.2.0.gem`
 - `irb` and then `require 'smashing'`
 
