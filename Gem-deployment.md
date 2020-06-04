@@ -33,7 +33,7 @@ Commands are not in any special order. They may be useful when building or testi
 
 - [ ] Check any open issues or pending PRs
 - [ ] Confirm the GitHub milestone is good
-- [ ] Update version in gemspec and in version.rb
+- [ ] Update version in gemspec and in version.rb, and also the date in gemspec
 - [ ] Do we need to update the Changelog? Maybe the release date?
 - [ ] Try `rake test` or testing the current version. Does it work?
 - [ ] Create tag
