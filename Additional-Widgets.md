@@ -260,6 +260,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Shopify Data](https://gist.github.com/myjanky/547b46be893f3cd6c62b077027cb3122) | Display number of orders or any other data| [myjanky](https://github.com/myjanky) |
 | [Shoutbox](https://gist.github.com/georgeyord/3401cd33d5375bbac81d) _(Github [repo](https://github.com/georgeyord/dashing-shoutbox))_ | Shoutbox to share messages with dashboard viewers | [georgeyord](http://github.com/georgeyord)
 | [Sidekiq](https://gist.github.com/pallan/57f778cace40fd56fb4d) | Display stats for a Sidekiq Background system | [pallan](http://github.com/pallan)
+| [Singapore Rain Radar](https://github.com/lucapxl/smashing_widget_rainsg) | Smashing widget that displays an animated radar of the current rain areas in Singapore. | [Luca Sari](https://github.com/lucapxl) 
 | [SirPortly tickets](https://gist.github.com/joren/6318472) | Show open tickets for a SirPortly department | [joren](http://github.com/joren)
 | [Slack User Presence](https://gist.github.com/machadolab/c948672c4a6855c48a596dd4fbbb9646) | Show Slack user presence | [machadolab](https://github.com/machadolab) |
 | [Slideshare User Info](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/slideshare_user.rb) | Slideshare User Info (Followers, Number of Slides)| [ephigenia](https://github.com/Ephigenia) |
