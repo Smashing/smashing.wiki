@@ -12,3 +12,9 @@ Use Brightbox-supplied packages, they have a Launchpad package repo page and eve
 See https://www.brightbox.com/docs/ruby/ubuntu/
 
 When the smashing installation instantly fails due to being unable to located openssl, run 'apt install build-essential libssl-dev' - as per https://github.com/Smashing/smashing/issues/28#issuecomment-268635142
+
+# Windows 10
+
+- Make sure you installed a compatible version of ruby from this list: https://github.com/Smashing/smashing/blob/master/.travis.yml
+- Add "gem 'tzinfo-data'" to your projects gemfile
+- Add "ENV['TZ'] = 'Europe/Oslo'" on the very first line of config.ru. Use correct Time database from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
