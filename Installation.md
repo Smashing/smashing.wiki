@@ -16,5 +16,5 @@ When the smashing installation instantly fails due to being unable to located op
 # Windows 10
 
 - Make sure you installed a compatible version of ruby from this list: https://github.com/Smashing/smashing/blob/master/.travis.yml
-- Add "gem 'tzinfo-data'" to your projects gemfile
-- Add "ENV['TZ'] = 'Europe/Oslo'" on the very first line of config.ru. Use correct Time database from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+- Add "gem 'tzinfo-data'" to your project gemfile
+- Add "ENV['TZ'] = 'Europe/Oslo'" on the very first line of config.ru. Use correct TZ database from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
