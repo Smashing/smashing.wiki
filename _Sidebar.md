@@ -16,6 +16,7 @@
   - [[How to: Deploy to Heroku]]
   - [[How to: Run Dashing on Puma]]
 * How Tos
+  - [[How to: post data to your dashboard and widgets]]
   - [[How to: Define a data model and store history data to database]]
   - [[How to: Prevent a job from overlapping with itself]]
   - [[How to: Send HTML data to your widgets]]
