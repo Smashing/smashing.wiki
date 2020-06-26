@@ -69,6 +69,10 @@ in the post, which contains the prefix `http://localhost:3030/dashboards/`
 followed by the dashboard name, which also matches the value
 from the dashboard URL.
 
+The `reload` event is handled the [CoffeeScript code](https://github.com/Smashing/smashing/blob/3a4af346b071c2386878a551bd1d103eb603db98/javascripts/dashing.coffee#L43)
+that is serving the dashboard. You can have a look at the source code and
+add new events and their handlers.
+
 ## Source code
 
 If you would like to look at the code handling the requests, look
