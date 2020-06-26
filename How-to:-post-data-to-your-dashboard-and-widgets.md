@@ -38,6 +38,10 @@ in the post, which contains the prefix `http://localhost:3030/widgets/`
 followed by the widget name, which also matches the value
 from `jobs/sample.rb` job.
 
+You should be able to craft the message format according to your widget
+data. You can look at the job Ruby file, and find the `send_event`
+call. The format of the data for a widget will be detailed there.
+
 ### Dashboards
 
 Besides sending data to widgets, you can also post to a
