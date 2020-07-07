@@ -1,5 +1,5 @@
 This issue seems to have a few common denominators:
-1. Widgets are blank, until you cancel the prosess
+1. Widgets are blank, until you cancel the process
 2. Happens on every widget, including the ones on default sample dashboards.
 3. Appears on Ubuntu.
 
