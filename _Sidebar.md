@@ -12,7 +12,7 @@
 * Troubleshooting
   - [[How to: Debug incoming widget data]]
   - [[Uncaught TypeError: e.data.search is not a function]]
-  - [[Widgets not displaying data before canceling prosess]]
+  - [[Widgets not displaying data before canceling process]]
 * Deploying dashboards
   - [[How to: Deploy to Heroku]]
   - [[How to: Run Dashing on Puma]]
