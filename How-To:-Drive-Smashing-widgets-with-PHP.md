@@ -7,6 +7,7 @@ To leverage an existing code base or separate the dashboard from the data source
 1. Create a function library to allow POSTing data to the dashing widget.
 
   [This repository has a function library](https://github.com/halfordfan/smashing-php-poster)
+
   [This is an example Smashing job](https://gist.github.com/halfordfan/7dea9c3c3f2293ac0125c8d4987cc37e)
 
 2. Edit the function library to insert the Smashing widget URL and the auth token.
