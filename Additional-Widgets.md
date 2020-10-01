@@ -175,7 +175,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Klout Score](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/klout_score.rb) | Klout Score | [ephigenia](https://github.com/Ephigenia) |
 | [KVB next trains](https://gist.github.com/bascht/6081707) | Show the next KVB Trains from a station next to you | [bascht](https://github.com/bascht) |
 | [LastFM](https://github.com/craigcoles/lastfm-widget) | Display the most recently played or currently playing track | [Craig Coles](https://github.com/craigcoles/) |
-| [Leaflet with Migration](https://github.com/halfordfan/Leaflet-Migration-Smashing-Widget) | Display flight paths with animation on a map | [halfordfan] (https://github.com/halfordfan/) |
+| [Leaflet with Migration](https://github.com/halfordfan/Leaflet-Migration-Smashing-Widget) | Display flight paths with animation on a map | [halfordfan](https://github.com/halfordfan/) |
 | [Libraryh3lp](https://gist.github.com/visibilityspots/ae32dc897e83980e16f6) | Show the state of some libraryh3lp chat group and users | [visibilityspots](https://github.com/visibilityspots/) |
 | [Librato Metrics](https://gist.github.com/mtowers/8324021) | Create a graph based on metrics reported by [Librato](https://metrics.librato.com/) | [Matt Towers](https://github.com/mtowers)
 | [Line Chart](https://github.com/jorgemorgado/dashing-linechart) | Simple widget to render line charts on Dashing | [Jorge Morgado](https://github.com/jorgemorgado) |
