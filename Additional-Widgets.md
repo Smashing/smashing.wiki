@@ -246,8 +246,9 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [RescueTime usage](https://gist.github.com/gregschwartz/25b9f0d5260498e0d69a) | Show daily total time in a RescueTime productivity grade | [Greg Schwartz](https://github.com/gregschwartz) |
 | [Rickshaw Graph](https://gist.github.com/jwalton/6614023) | Drop-in replacement for the built in Graph widget | [Benbria](https://github.com/benbria) |
 | [Rollbar Time of Last Deploy](https://gist.github.com/dragonai/fab612ffc94403b687e5) | Displays how long ago the last deploy was according to Rollbar | [Shehmeer Jiwani](https://github.com/dragonai) |
+| [Room-temperature](https://github.com/janneshecht/Room-temperature) | Displays the current room-temperature and humidity updated by a Wemos D1 Mini | [Jannes Hecht](https://github.com/janneshecht) |
 | [RSS Feeds](https://gist.github.com/toddq/5422482) | Display multiple RSS news feeds. | [toddq](https://github.com/toddq) |
-| [RSS Feeds (Updated)](https://gist.github.com/rdempsey/8a8c98848f147d6d3a1a) | Display multiple RSS news feeds. | [Robert Dempsey](https://github.com/rdempsey) |
+| [RSS Feeds (Updated)](https://gist.github.com/rdempsey/8a8c98848f147d6d3a1a) |Display multiple RSS news feeds. | [Robert Dempsey](https://github.com/rdempsey) |
 | [Santander bikes (ex. Barclays bike) live status](https://gist.github.com/alexisrobert/cfdb32371db7a240263c) | Live status for London's Santander bikes (Barclays bike) | [Alexis Robert](https://github.com/alexisrobert) |
 | [Semaphore Branch Status Monitor](https://gist.github.com/dragonai/bfa70e8e85a5f64b44aa) | Displays color-coded build statuses of all branches of a Semaphore repository | [Shehmeer Jiwani](https://github.com/dragonai) |
 | [Semaphore CI](https://github.com/rastasheep/semaphore-dashing) | Display build status of project on [Semaphore CI](https://semaphoreapp.com) | [rastasheep](https://github.com/rastasheep) |
