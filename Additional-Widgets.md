@@ -89,6 +89,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Font Awesome Icon](https://gist.github.com/tolleiv/da8fcf69316b1d16fcf6) | Font Awesome Icons | [tolleiv](https://github.com/tolleiv) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
 | [Forecast.io w/ Skycons](https://gist.github.com/toddq/5422352) | Displays weather from forecast.io with Skycons | [toddq](https://github.com/toddq) |
+| [Forex Rates](https://gist.github.com/humzakhatri/f828cf626248f22120440b7d7325c1d4) | Displays different foreign exchange rates.| [humzakhatri](https://github.com/humzakhatri) |
 | [Foursquare Widget](https://gist.github.com/parthibanloganathan/6186456) | Checkins with images for a Foursquare venue | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Foursquare checkins widget](https://gist.github.com/visibilityspots/cb1a95fdb16ef662842a) | Simple display of total # checked in people at a venue | [visibilityspots](https://github.com/visibilityspots) |
 | [Foursquare Venue Checkins](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/foursquare_venue.rb) | Checkins on a foursquare venue | [ephigenia](https://github.com/Ephigenia) |
