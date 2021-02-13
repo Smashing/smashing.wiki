@@ -297,6 +297,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Thruk nagios status](https://gist.github.com/exzz/11033725) | Nagios status with thruk front end | [Nicolas Leclercq](https://github.com/exzz) |
 | [Timeline](https://github.com/aysark/dashing-timeline) | A stylish vertical/horizontal timeline to display various past/upcoming dates/events | [aysark](https://github.com/aysark) |
 | [Time Since Last](https://gist.github.com/hannesfostie/5420959) | Tracks time past since the last occurrence of an event | [hannesfostie](https://github.com/hannesfostie) |
+| [Todoist Tasks](https://gist.github.com/humzakhatri/73695b0f3cc724b18f9b4e83ffbd2019) | Fetches and displays today's tasks from todoist.| [humzakhatri](https://github.com/humzakhatri) |
 | [Traffic from TomTom](https://gist.github.com/sighmin/5628306) | Ranks drivings times of routes using dynamic traffic data | [sighmin](https://github.com/sighmin) |
 | [Transilien Next Trains](https://framagit.org/tg/transilien_next_trains) | Next train departures and status for a favorite train station of Transilien (Paris main suburban railway network) | [Thomas G](https://framagit.org/tg) |
 | [Trello](https://gist.github.com/mordonez/7091924) | Display Trello boards info | [mordonez](https://github.com/mordonez) |
