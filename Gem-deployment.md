@@ -37,5 +37,7 @@ Commands are not in any special order. They may be useful when building or testi
 - [ ] Do we need to update the Changelog? Maybe the release date?
 - [ ] Try `rake test` or testing the current version. Does it work?
 - [ ] Create tag
-- [ ] Upload to RubyGems
+- [ ] Upload to [RubyGems](https://guides.rubygems.org/publishing/)
+  * `gem build smashing.gemspec`
+  * `gem push smashing-1.1.1.1....gem`
 - [ ] Announce it
