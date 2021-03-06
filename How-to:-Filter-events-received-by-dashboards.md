@@ -2,7 +2,7 @@ Since 1.3.2 Smashing provides a way to filter the events that are sent to dashbo
 
 In 1.3.3 some issues with this implementation were fixed, and then in 1.3.4 we added a flag to control whether the events are filtered or not. This flag is enabled by default, meaning we reduce the number of events sent to each dashboard.
 
-You can control this setting by changing the value of `Dashing.filterEvents = true|false`. This can be done in you `application.coffee`.
+You can control this setting by changing the value of `Dashing.filterEvents = true|false`. This can be done in your `application.coffee` or individual dashboard inline javascript.
 
 If `Dashing.filterEvents = false`, then the URL `/events` will return the data for all the events in Smashing. Whereas with `Dashing.filterEvents = true` dashboards will use a URL similar to `/events?ids=synergy,buzzwords,abc`.
 
