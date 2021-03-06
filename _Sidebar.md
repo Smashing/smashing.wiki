@@ -7,6 +7,7 @@
   - [[How to: Run smashing on a sub path]]
   - [[How to: Run on a different port, or in production]]
   - [[How to: Init.d script]]
+  - [[How to: Filter events received by dashboards]]
 * Security
   - [[How to: Add authentication]]
 * Troubleshooting
