@@ -72,6 +72,8 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Constant Contact](https://gist.github.com/jonasrosland/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [jonasrosland](https://github.com/jonasrosland) |
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
+| [CTA Bus Widget](https://gist.github.com/deversmann/e0ffa81df3e25171f993b1bc40c91b18) | Shows arrival times for your favorite CTA (Chicago) bus stops | [Damien](https://github.com/deversmann) |
+| [CTA Train Widget](https://gist.github.com/deversmann/6c5ccb54433bf13fc64273f4706d771b) | Shows arrival times for your favorite CTA (Chicago) 'L' train stations | [Damien](https://github.com/deversmann) |
 | [Daily Dilbert](https://gist.github.com/7025094) | Daily Dilbert strip retrieved from http://www.dilbert.com | [Brunas](https://github.com/Brunas) |
 | [Daily XKCD](https://gist.github.com/matt-snider/fd453f2c31a9d0131c52) | Daily XKCD comic retrieved from http://xkcd.com/ | [matt-snider](https://github.com/matt-snider) |
 | [Desk.com Case Count](https://gist.github.com/runar/8927307) | Get the number of cases in your Desk.com account, using their [API](http://dev.desk.com) | [Runar](https://github.com/runar) |
