@@ -28,7 +28,7 @@ These instructions were tested on Windows 10 Pro, with Ruby 3.0.0 (stable at the
 Smashing on Windows, please get in contact in our [chat](https://gitter.im/Smashing) for support. In case you have confirmed that you found
 a bug in Smashing, create an issue using the existing label "windows".
 
-In case you prefer to use the Windows Subsystem for Linux (WSL) it has been [tested and confirmed](https://github.com/Smashing/smashing/issues/168#issuecomment-650660577) to work with too.
+>NOTE: In case you prefer to use the Windows Subsystem for Linux (WSL) it has been [tested and confirmed](https://github.com/Smashing/smashing/issues/168#issuecomment-650660577) to work with too.
 
 - Use your preferred Ruby installation method; the tested version for this article was 3.0.0 with RubyInstaller
 - Make sure you installed a compatible version of Ruby from this list: https://github.com/Smashing/smashing/blob/master/.travis.yml
