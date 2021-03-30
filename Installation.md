@@ -61,3 +61,7 @@ specific information. For example, in the test environment used for this article
 the solution was to replace it with `eventmachine (1.2.7)`. Now it should use the right version we installed earlier with `--platform=ruby` without
 warnings.
 
+## Sample dashboard does not load on Windows, shows only a blank screen
+
+You may find [this issue](https://github.com/Shopify/dashing/issues/249) when you do not have Node.js installed in your operating system.
+
