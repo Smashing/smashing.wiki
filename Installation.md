@@ -42,7 +42,7 @@ Now you should be able to start Smashing with `smashing start`, and access your 
 
 ## Problems starting smashing due to thin/eventmachine
 
-For a long time (over a year at the time of writing) Windows has had issues with eventmachine and thin gems. You may encounter an
+For a long time (over a year at the time of writing) Windows has had [issues with eventmachine](https://github.com/Smashing/smashing/issues/166) and thin gems. You may encounter an
 error message like `rb:2:in `require': cannot load such file -- 3.0/rubyeventmachine (LoadError)`
 
 Unfortunately, at this time there is no known fix for that in the latest release of eventmachine. There are, however, workarounds:
