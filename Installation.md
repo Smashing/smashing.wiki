@@ -21,6 +21,6 @@ _TODO: help wanted to write this section_
 
 # Windows 10
 
-- Make sure you installed a compatible version of ruby from this list: https://github.com/Smashing/smashing/blob/master/.travis.yml
+- Make sure you installed a compatible version of ruby from this list: https://github.com/Smashing/smashing/blob/master/.github/workflows/main.yml
 - Add "gem 'tzinfo-data'" to your project gemfile
 - Add "ENV['TZ'] = 'Europe/Oslo'" on the very first line of config.ru. Use correct TZ database from https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
