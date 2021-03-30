@@ -63,5 +63,24 @@ warnings.
 
 ## Sample dashboard does not load on Windows, shows only a blank screen
 
-You may find [this issue](https://github.com/Shopify/dashing/issues/249) when you do not have Node.js installed in your operating system.
+You may find [this issue](https://github.com/Shopify/dashing/issues/249) after starting your dashboard. The first thing you must do is look at the
+browser console. If you see a message similar to the following:
 
+```
+TypeError:
+no implicit conversion of Hash into Integer
+# ./vendor/bundle/ruby/3.0.0/gems/execjs-2.7.0/lib/execjs/external_runtime.rb:176:in `initialize'
+```
+
+Then your version of Ruby and `execjs` are not compatible at the moment, due to [this pending issue](https://github.com/rails/execjs/issues/91#issuecomment-753739878). There is an [existing pull request](https://github.com/rails/execjs/pull/95) that solves it, but it has not
+been reviewed.
+
+Alternatively, if your error looks like:
+
+```
+Uncaught Error: ExecJS::ProgramError: TypeError: Object doesn't support this property or method
+  (in C:/Users/Bruno/Development/ruby/Ruby30-x64/lib/ruby/gems/3.0.0/gems/execjs-2.7.0/lib/execjs/external_runtime.rb:39:in `exec')
+```
+
+Then you are probably missing `npm`. Install it on Windows (the stable version is always recommended), confirm you can access
+`node` and `npm` from the command line (otherwise close and start the terminal session again), and restart your dashboard.
