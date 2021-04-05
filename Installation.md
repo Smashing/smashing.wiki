@@ -31,7 +31,7 @@ a bug in Smashing, create an issue using the existing label "windows".
 >NOTE: In case you prefer to use the Windows Subsystem for Linux (WSL) it has been [tested and confirmed](https://github.com/Smashing/smashing/issues/168#issuecomment-650660577) to work with too.
 
 - Use your preferred Ruby installation method; the tested version for this article was 3.0.0 with RubyInstaller
-- Make sure you installed a compatible version of Ruby from this list: https://github.com/Smashing/smashing/blob/master/.travis.yml
+- Make sure you installed a compatible version of Ruby from this list: <https://github.com/Smashing/smashing/blob/master/.github/workflows/main.yml>
 
 After you have installed Smashing, you can create a dashboard with `smashing new test && cd test`. Then you will have to complete the following steps:
 
