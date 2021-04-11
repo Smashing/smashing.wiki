@@ -4,12 +4,12 @@ Finally, you are also able to create a completely new widget from scratch. The e
 
 ## Sharing your widget
 
-If the widget is in a gist file, you can use the Smashing command smashing install GIST_ID, and it will copy all the files in place. Be sure to check out the gist's README to see if you need to do any extra configuration.
+If the widget is in a gist file, you can use the Smashing command `smashing install GIST_ID`, and it will copy all the files in place. Be sure to check out the gist's README to see if you need to do any extra configuration.
 
 The easiest way to share a widget is to create a gist with the required files. Be sure to include a README with some instructions on how to use it. Bonus points for including pictures or a link to a live demo.
 
-**If you think your widget could be used by other users, feel free to [share it with the community]((https://github.com/Smashing/smashing/wiki/Additional-Widgets)).**
+**If you think your widget could be used by other users, feel free to [share it with the community](https://github.com/Smashing/smashing/wiki/Additional-Widgets).**
 
 ## Known issues
 
-- If your widget has an empty HTML, batman.js fails to render it. A workaround is including any content to your widget HTML, for example `<-- -->` (empty HTML comment), `&nbsp;` (HTML non blank white space), etc…
+- Your dashboard will not be working properly if your widget has an empty HTML file. A workaround is including any content to your widget HTML, for example `<!---->` (empty HTML comment), `&nbsp;` (HTML non blank white space), etc… This is a limitation from batman.js which is unfortunately not supported anymore.
