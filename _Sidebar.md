@@ -1,7 +1,9 @@
 * [[Home]]
-* [[Additional Widgets]]
 * [[Dashing Workshop]]
 * [[Installation]]
+* Widgets
+  - [[Writing a new widget]]
+  - [[Additional Widgets]]
 * Configuration
   - [[How to: Change the default dashboard]]
   - [[How to: Run smashing on a sub path]]
