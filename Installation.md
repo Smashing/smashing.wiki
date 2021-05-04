@@ -18,7 +18,9 @@ See https://www.brightbox.com/docs/ruby/ubuntu/
 
 When the smashing installation instantly fails due to being unable to located openssl, run 'apt install build-essential libssl-dev' - as per https://github.com/Smashing/smashing/issues/28#issuecomment-268635142
 
-## "implicit declaration of function 'thin_http_parser_init' is invalid in C99" when installing Smashing
+## Troubleshooting
+
+### "implicit declaration of function 'thin_http_parser_init' is invalid in C99" when installing Smashing
 
 See [this issue](https://github.com/Smashing/smashing/issues/174) for more context. The suggested workaround is
 one of the following commands (depending on your environment).
@@ -54,7 +56,9 @@ After you have installed Smashing, you can create a dashboard with `smashing new
 
 Now you should be able to start Smashing with `smashing start`, and access your dashboards visiting `http://localhost:3030/` 🎉 
 
-## Problems starting smashing due to thin/eventmachine
+## Troubleshooting
+
+### Problems starting smashing due to thin/eventmachine
 
 For a long time (over a year at the time of writing) Windows has had [issues with eventmachine](https://github.com/Smashing/smashing/issues/166) and thin gems. You may encounter an
 error message like `rb:2:in `require': cannot load such file -- 3.0/rubyeventmachine (LoadError)`
@@ -75,7 +79,7 @@ specific information. For example, in the test environment used for this article
 the solution was to replace it with `eventmachine (1.2.7)`. Now it should use the right version we installed earlier with `--platform=ruby` without
 warnings.
 
-## Sample dashboard does not load on Windows, shows only a blank screen
+### Sample dashboard does not load on Windows, shows only a blank screen
 
 You may find [this issue](https://github.com/Shopify/dashing/issues/249) after starting your dashboard. The first thing you must do is look at the
 browser console. If you see a message similar to the following:
