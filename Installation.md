@@ -8,7 +8,7 @@ Official docs are hard to come by.
 - DigitalOcean publishes guides on [Install Ruby on CentOS 7](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-centos-7) but that one's using `rbenv`
 - [Install newer Ruby via RPM](http://dangphuongnam.com/article/9/how-to-install-ruby-and-rails-on-centos-7-via-rpm)
 
-# Ubuntu 16.04
+# Ubuntu
 
 _TODO: update to latest Ubuntu LTS_
 
@@ -17,6 +17,20 @@ Use Brightbox-supplied packages, they have a Launchpad package repo page and eve
 See https://www.brightbox.com/docs/ruby/ubuntu/
 
 When the smashing installation instantly fails due to being unable to located openssl, run 'apt install build-essential libssl-dev' - as per https://github.com/Smashing/smashing/issues/28#issuecomment-268635142
+
+## "implicit declaration of function 'thin_http_parser_init' is invalid in C99" when installing Smashing
+
+See [this issue](https://github.com/Smashing/smashing/issues/174) for more context. The suggested workaround is
+one of the following commands (depending on your environment).
+
+```
+gem install thin -v '1.8.0' -- --with-cflags="-Wno-error=implicit-function-declaration"
+
+# or if installing in another directory/prefix
+
+sudo gem install thin -v '1.8.0' -n /usr/local/bin -- --with-cflags="-Wno-error=implicit-function-declaration" local/usr/bin
+sudo gem install smashing -n /usr/local/bin
+```
 
 # macos
 
