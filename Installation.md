@@ -34,7 +34,7 @@ sudo gem install thin -v '1.8.0' -n /usr/local/bin -- --with-cflags="-Wno-error=
 sudo gem install smashing -n /usr/local/bin
 ```
 
-### installating on Raspi buster
+### Installation on Raspi Buster
 
 If you have trouble installing Smashing on Raspberry Pi, [this issue](https://github.com/Smashing/smashing/issues/167) may help you.
 The suggested workaround is:
