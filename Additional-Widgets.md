@@ -70,6 +70,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Coderwall Rank](https://gist.github.com/mathias/7293278) | Show your team's Coderwall rank | [mathias](https://github.com/mathias) |
 | [Confluence Calendar](https://gist.github.com/rahulsom/350f00cd49c782157ee4) | Show confluence calendar's events | [Rahul Somasunderam](https://github.com/rahulsom) |
 | [Constant Contact](https://gist.github.com/jonasrosland/067d8c80168258013c67) | Show the number of subscribers for your distribution lists | [jonasrosland](https://github.com/jonasrosland) |
+| [Corona incidence] (https://github.com/achmet9948/Corona-incidence-Widget) | Shows the current corona incidence value for a german city | achmet9948 (https://github.com/achmet9948) | 
 | [Countdown](https://gist.github.com/ruleb/5353056) | Countdown widget | [Ruleb](https://github.com/ruleb) |
 | [Countdown. REVISED EDITION!!!!](https://gist.github.com/ioangogo/7b9208d0ef41c90ec322/) | A revised version of ruleb's countdown widget, that for some reason removed the widget when there was 1 hour left. | [ioangogo](https://github.com/ioangogo). Forked from [Ruleb](https://github.com/ruleb) |
 | [CTA Bus Widget](https://gist.github.com/deversmann/e0ffa81df3e25171f993b1bc40c91b18) | Shows arrival times for your favorite CTA (Chicago) bus stops | [Damien](https://github.com/deversmann) |
