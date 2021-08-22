@@ -286,6 +286,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Stash Pull Requests](https://gist.github.com/warmfusion/5923565) | Display open pull requests for projects or specific repositories from [Stash](http://www.atlassian.com/software/stash/overview) | [warmfusion](https://github.com/warmfusion) |
 | [StatusPage.io](https://github.com/warrenguy/dashing-statuspageio) | Display status of a service using the StatusPage.io status page service. e.g. Linode, New Relic, Travis CI, and many others. | [Warren Guy](https://warrenguy.me) |
 | [StockTwits comments](https://gist.github.com/greedo/de40f22025532862fbe7) | Displays recent comments on your favorite stocks from [StockTwits](http://stocktwits.com/) | [greedo](https://github.com/greedo) & [michaelqlarson](https://github.com/michaelqlarson) |
+| [StonkBoard](https://github.com/nrkramer/Stonkboard) | Displays a dashboard of your favorite stocks (stonks). | [Nolan Kramer](https://github.com/nrkramer) |
 | [Stripe Stats](https://github.com/willjohnson/dashing-stripe-stats) | Display number of customers and monthly revenue from Stripe. | [Will Johnson](https://github.com/willjohnson) |
 | [Subway Info](https://gist.github.com/parthibanloganathan/5873710) | Subway information like train arrival time, station, etc. for New York and other cities. | [parthibanloganathan](https://github.com/parthibanloganathan) |
 | [Table](https://gist.github.com/nick123pig/9c7cb3030f63ad10e517) | HTML table widget | [Nick Stocchero](https://github.com/nick123pig) |
