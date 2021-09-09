@@ -31,5 +31,6 @@
   - [[How to: update dashboard in Django]]
   - [[How to: Update font awesome fonts from version 3 to 4]]
   - [[How to: Use New Relic with Dashing]]
+  - [[How to: precompile assets]]
 * Development
   - [[Gem deployment]]
