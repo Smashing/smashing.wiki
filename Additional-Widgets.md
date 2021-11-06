@@ -193,7 +193,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Memegenerator](https://gist.github.com/wildekek/f38f6184c9f82fefb200) | Display meme generator images | [wildekek](https://github.com/wildekek) |
 | [Microsoft To Do Integration](https://github.com/olyphar/wid-mstodo) | Authenticates with Azure AD and retrieves open tasks for current user from Microsoft To Do (successor of Wunderlist) | [olyphar](https://github.com/olyphar)
 | [MixPanel Event Total](https://gist.github.com/ilyakatz/6175747) | Display total number of events from MixPanel  | [Ilya Katz](https://github.com/ilyakatz) |
-| [MongoDb Stats](https://github.com/amalfra/dashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
+| [MongoDB Stats](https://github.com/amalfra/smashing-mongo) | A widget to display mongodb server stats  | [Amal Francis](https://github.com/amalfra) |
 | [MyWind](https://gist.github.com/simoneb/9041024) | Displays information about your Italian Wind mobile contract (SMS, voice minutes, data, ...) | [Simone Busoli](https://github.com/simoneb) |
 | [MQTT](https://gist.github.com/jmb/ac36d16a5180c3d2032a) | Dashing job to subscribe to [MQTT](http://mqtt.org) data | [jmb](https://github.com/jmb) |
 | [Nagios](https://github.com/aelse/dashing-nagios) | Nagios warning and error counts | [Alexander Else](https://github.com/aelse) |
