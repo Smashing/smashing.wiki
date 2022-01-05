@@ -10,7 +10,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 
 | Name       | Description |     Author     |
 |------------|-------------|--------------|
-| [Aare Temperature](https://github.com/lbischof/dashing-aare-temperatur) | Displays the current temperature of the swiss Aare river | [lbischof](https://github.com/lbischof) |
 | [Advent Calendar](https://github.com/BlackPepperSoftware/dashing-advent) | Displays advent images in December in front of a snowy background | [matthewgerrard](https://github.com/matthewgerrard) @ [Black Pepper](https://github.com/BlackPepperSoftware)|
 | [Airbrake](https://github.com/ParkWhiz/dashing-airbrake) | Count of unresolved errors for Airbrake projects | [mstratman](https://github.com/mstratman) @ [ParkWhiz](https://github.com/ParkWhiz) |
 | [Airparif](https://gist.github.com/ChadiEM/688c9a1a135fcebbbb3332e9cd8e8c82) | Airparif Map and Pollution Index in Paris & Ile de France | [ChadiEM](https://github.com/ChadiEM) |
@@ -345,7 +344,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [Youtube Playlist Stats](https://gist.github.com/jonasrosland/106829a06da0704a11fa) | Youtube Playlist Stats | [jonasrosland](https://github.com/jonasrosland) |
 | [Zabbix Trigger](https://gist.github.com/chojayr/7401426) | Show number of zabbix triggers | [chojayr](https://github.com/chojayr) |
 | [Zendesk View Counts](https://gist.github.com/Skeyelab/9bc044bc7f68aa365157) | Show counts from any number of Zendesk views | [Eric Dahl](https://github.com/Skeyelab) |
-| [Zenoss](https://github.com/lbischof/dashing-zenoss) | Shows Zenoss events | [lbischof](https://github.com/lbischof) |
 | [Scoverage](https://gist.github.com/Pritesh-Patel/b94cf564c8fcba43b013) | Show scoverage percentage from jenkins | [Pritesh Patel](https://gist.github.com/Pritesh-Patel)
 ## Other Third Party Tools
 
