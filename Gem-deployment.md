@@ -31,7 +31,7 @@ Commands are not in any special order. They may be useful when building or testi
 
 ## Release Checklist
 
-- [ ] Check any open issues or pending PRs
+- [ ] Check any open issues or pending PRs (anything that deserves label:security?)
 - [ ] Confirm the GitHub milestone is good
 - [ ] Update version in gemspec and in version.rb, and also the date in gemspec
 - [ ] Do we need to update the Changelog? Maybe the release date?
