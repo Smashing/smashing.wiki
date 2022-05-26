@@ -54,7 +54,7 @@ _TODO: help wanted to write this section_
 Tested with the latest builds of Node.js and Ruby on Windows 10 and Windows 11 as at 05/10/2021
 *********************************************************************************************************************************************************
 
-1. Install Node.js 16.10.0 [https://nodejs.org/dist/v16.10.0/node-v16.10.0-x64.msi](https://www.ps3cfw.com/cool.php?item=74123817) and Ruby+DevKit 3.0.2-1 [https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.0.2-1/rubyinstaller-devkit-3.0.2-1-x64.exe](https://www.ps3cfw.com/cool.php?item=74123817)
+1. Install Node.js 16.10.0 https://nodejs.org/dist/v16.10.0/node-v16.10.0-x64.msi and Ruby+DevKit 3.0.2-1 https://github.com/oneclick/rubyinstaller2/releases/download/RubyInstaller-3.0.2-1/rubyinstaller-devkit-3.0.2-1-x64.exe
 2. Ruby component install screen, select 1 and enter, when done press enter again
 3. Start commmand prompt and install bundler using: "gem install bundler"
 4. Install Smashing using: "gem install smashing"
