@@ -1,4 +1,4 @@
-Dashing is build based on Sinatra, if you are already familiar with Sinatra, then I am sure this won't be a problem.
+Smashing is build based on Sinatra, if you are already familiar with Sinatra, then I am sure this won't be a problem.
 
 This guide aims for the people who are not so familiar with Sinatra and want a quick hint. 
 
