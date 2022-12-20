@@ -86,7 +86,6 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [FB link stats](https://gist.github.com/gregology/5196740) | Details of facebook link shares | [Gregology](https://github.com/gregology) |
 | [FB page stats](https://github.com/foobugs/foobugs-dashboard/blob/master/jobs/facebook.rb) | Details of facebook page stats | [ephigenia](https://github.com/Ephigenia) |
 | [FB Posts and Page Info](https://github.com/ssalinas/facebook_posts) | Facebook page information and a carosel of tagged posts | [ssalinas](https://github.com/ssalinas) |
-| [Fikket participants](https://gist.github.com/joren/5525808) | Amount of participants for a Fikket event | [joren](https://github.com/joren) |
 | [Fitbit](https://github.com/kevintuhumury/dashing-fitbit) | Displays your steps, calories, distance, battery level and more from Fitbit.com | [kevintuhumury](https://github.com/kevintuhumury) |
 | [Font Awesome Icon](https://gist.github.com/tolleiv/da8fcf69316b1d16fcf6) | Font Awesome Icons | [tolleiv](https://github.com/tolleiv) |
 | [Forecast.io Weather](https://gist.github.com/mjamieson/5274790) | Displays weather from forecast.io | [mjamieson](https://github.com/mjamieson) |
