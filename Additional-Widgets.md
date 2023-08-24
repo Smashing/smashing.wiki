@@ -201,6 +201,7 @@ _Note: These widgets are maintained by third party authors. If you have any issu
 | [National Rail Live Data](https://github.com/Smittey/Dashional-Rail) | Dashional Rail - Live train schedule updates from National Rail for a specified station | [Smittey](https://github.com/Smittey) |
 | [Nest](https://github.com/Eric-Gonzalez/nest-dashing-widget) | Nest thermostat data | [Eric Gonzalez](https://github.com/Eric-Gonzalez) |
 | [netatmo](https://github.com/olf/dashing_netatmo) | measurements from your netatmo personal weather station | [Olf](https://github.com/olf) |
+| [netatmo](https://github.com/gazzmanzx6/smashing_netatmo) | measurements from your netatmo personal weather station | [Gazzmanzx6](https://GitHub.com/gazzmanzx6) |
 | [Network graph from Nagios XI Data](https://github.com/lucapxl/smashing_widget_nagiosxi_network) | Display a network graph from bandwidth data collected from Nagios XI | [Luca Sari](https://github.com/lucapxl) |
 | [Newrelic](https://gist.github.com/assimovt/5181244) | Newrelic metrics | [assimovt](https://github.com/assimovt) |
 | [Newrelic Insights](https://gist.github.com/jamesmoriarty/9f743c5f130e46fe497d) | Newrelic Insights Query | [jamesmoriarty](https://github.com/jamesmoriarty) |
